@@ -1,5 +1,6 @@
 # Da Nang coffee to Sweden
 
+- [HANDOFF.md](HANDOFF.md): start here to run, change or publish your own copy. [HANDOFF_PROMPT.md](HANDOFF_PROMPT.md) is a prompt to paste into Claude
 - [BUSINESS_PLAN.md](BUSINESS_PLAN.md): the plan, costs, import checklist and first 90 days
 - [docs/](docs/): the website, live at https://danang-coffee-sweden.netlify.app (copy at https://elvec1o.github.io/hai-van-kaffe/). Plain HTML, no build step
   - `index.html`: the project page: business plan, the four designs, and draft messages to the roastery, freight companies and cafés

@@ -1,6 +1,6 @@
 # Business plan: roasted coffee from Da Nang to Sweden
 
-Name not chosen yet: Hải Vân Kaffe, Fika Đá, Rang or Sông Hàn. Check trademark and domain before using one.
+Name not chosen yet. The nine candidates are Phin Fika, Bergsrost, Cloud Pass, Second Crack, Mist Line, Cloud Roast, Dimrost, Phinrost and Phinemang; the four designs also have their own working names. Check trademark and domain before using one.
 Written 27 December 2026. Amounts in SEK, at 2,475 VND per SEK.
 
 ## The plan in short

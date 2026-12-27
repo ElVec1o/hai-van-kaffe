@@ -74,3 +74,14 @@ footer{display:flex;justify-content:space-between;padding:1.4rem var(--pad);back
 .photo img{aspect-ratio:auto;height:clamp(240px,34vw,430px)}
 footer{flex-wrap:wrap;gap:.6rem 2rem}
 .hero>header,.hero>h1,.hero>.def{z-index:1}
+/* any name fits on one line; roast date shown on the bag */
+h1{width:max-content;white-space:nowrap}
+.date{grid-template-columns:1.6fr 1fr;align-items:center;overflow:hidden}
+.date p+p{margin-top:1.6rem;max-width:32rem}
+.front{width:min(380px,80%);justify-self:center;margin-block:-1rem}
+.front>svg{filter:drop-shadow(0 26px 30px #0009)}
+.specs article{background:#fff;padding:clamp(1.2rem,2.6vw,2.2rem)}.specs{gap:2rem}
+.specs .pack{margin-inline:auto}
+@media(max-width:800px){.date{grid-template-columns:1fr}.front{width:230px;margin-top:1rem}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.front{animation:tip linear both;animation-timeline:view();animation-range:cover 10% cover 60%}}}
+@keyframes tip{from{transform:rotate(9deg) translateY(40px)}to{transform:rotate(-3deg)}}

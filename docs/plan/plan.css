@@ -54,7 +54,8 @@ dl{margin:1rem 0 0}dl div{display:flex;justify-content:space-between;gap:1rem;pa
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .designs{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem 2rem;margin-top:2.4rem}.designs a{text-decoration:none}
-.designs img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 0 0 1px #0002,0 14px 34px #12352e2e;transition:transform .25s}.designs a:hover img{transform:translateY(-5px)}
+.designs img{display:block;width:100%;height:auto}
+.view{display:block;position:relative;overflow:hidden;border-radius:10px;box-shadow:0 0 0 1px #0002,0 14px 34px #12352e2e;transition:transform .25s}.designs a:hover .view{transform:translateY(-5px)}
 .designs h3{font-size:1.7rem;margin:1.1rem 0 0}.designs a:hover h3{text-decoration:underline}.designs p{margin:.3rem 0}
 .mail{display:grid;grid-template-columns:15rem 1fr;gap:1.5rem 2.5rem;margin-top:2.2rem;align-items:start}
 .who-to{display:flex;flex-direction:column}.who-to button{font:inherit;font-weight:600;text-align:left;color:#fff;background:none;border:0;border-top:1px solid #ffffff3d;padding:.9rem 0;cursor:pointer}
@@ -64,3 +65,9 @@ dl{margin:1rem 0 0}dl div{display:flex;justify-content:space-between;gap:1rem;pa
 .sheet button{font:inherit;font-weight:600;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.8rem 1.3rem;cursor:pointer}.sheet button:hover{background:#9b0d24}#copied{margin-left:1rem}
 .sheet :focus-visible{outline-color:var(--red)}
 @media(max-width:700px){.designs,.mail{grid-template-columns:1fr}.who-to button{padding:.7rem 0}}
+.view iframe{position:absolute;inset:0 auto auto 0;width:1280px;height:800px;border:0;transform-origin:0 0;pointer-events:none;opacity:0}.view iframe.on{opacity:1}
+.names{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.8rem}
+.names button{font:700 1.15rem/1 Familjen,sans-serif;min-height:46px;padding:.6rem 1.1rem;border:2px solid var(--deep);border-radius:99px;background:#fff;color:var(--deep);cursor:pointer}
+.names button:hover{background:#e6ece8}.names [aria-pressed=true]{background:var(--deep);color:#fff}
+.about-name{min-height:3.3rem;margin-bottom:0}.designs{margin-top:1.4rem}
+@media(max-width:700px){.about-name{min-height:6.6rem}}

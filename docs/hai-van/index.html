@@ -16,9 +16,9 @@
 <link rel="stylesheet" href="style.css">
 <script src="../shared/lang.js"></script>
 </head>
-<body data-photos data-sv="Hải Vân Kaffe | Rostat i Da Nang, drucket i Sverige" data-en="Hải Vân Kaffe | Roasted in Da Nang, poured in Sweden">
+<body data-photos data-own="Hải Vân Kaffe" data-sv="Hải Vân Kaffe | Rostat i Da Nang, drucket i Sverige" data-en="Hải Vân Kaffe | Roasted in Da Nang, poured in Sweden">
 <header class="top">
-  <a class="logo" href="#main">Hải Vân Kaffe</a>
+  <a class="logo" href="#main" data-name>Hải Vân Kaffe</a>
   <nav>
     <a href="#kaffe"><span lang="sv">Kaffet</span><span lang="en">Coffee</span></a>
     <a href="#story"><span lang="sv">Höglandet</span><span lang="en">The highlands</span></a>
@@ -32,6 +32,7 @@
   <picture class="view"><source media="(max-width:700px)" srcset="../photos/mountains-s.webp"><img src="../photos/mountains.webp" alt="" fetchpriority="high"></picture>
   <div class="haze" aria-hidden="true"><i></i><i></i></div>
   <svg class="flock" viewBox="0 0 120 60" aria-hidden="true"><g fill="none" stroke="#1d3a3a" stroke-width="2.6" stroke-linecap="round"><path d="M30 12q7-8 14 0q7-8 14 0"/><path d="M70 30q6-7 12 0q6-7 12 0"/><path d="M6 38q5-6 10 0q5-6 10 0"/></g></svg>
+  <div class="stand"><div data-bag="Brygg" data-brand="Hải Vân Kaffe"></div><div data-bag="Phin" data-brand="Hải Vân Kaffe"></div></div>
   <div class="hero-copy">
     <h1><span lang="sv">Rostat i Da&nbsp;Nang.<br>Drucket i Sverige.</span><span lang="en">Roasted in Da&nbsp;Nang.<br>Poured in Sweden.</span></h1>
     <p><span lang="sv">Odlat i höglandet runt staden, i små partier för köket hemma och för kaféer. Vi öppnar 2027.</span><span lang="en">Grown in the highlands around the city, in small batches for kitchens and cafés. We open in 2027.</span></p>
@@ -70,9 +71,9 @@
 
 <section class="origin">
   <div class="wrap two">
-    <h2><span lang="sv">Uppkallat efter passet</span><span lang="en">Named after the pass</span></h2>
+    <h2 data-why><span lang="sv">Uppkallat efter passet</span><span lang="en">Named after the pass</span></h2>
     <div>
-      <p><span lang="sv">Hải Vân betyder ungefär ”hav och moln”. Så heter bergspasset strax norr om Da Nang, där vägen klättrar från kusten rakt upp i dimman.</span><span lang="en">Hải Vân means roughly “sea and clouds”. It is the mountain pass just north of Da Nang, where the road climbs from the coast straight into the mist.</span></p>
+      <p data-about><span lang="sv">Hải Vân betyder ungefär ”hav och moln”. Så heter bergspasset strax norr om Da Nang, där vägen klättrar från kusten rakt upp i dimman.</span><span lang="en">Hải Vân means roughly “sea and clouds”. It is the mountain pass just north of Da Nang, where the road climbs from the coast straight into the mist.</span></p>
       <p><span lang="sv">Kaffet rostas i staden nedanför och flygs hit, så att det är veckor gammalt och inte månader när du öppnar påsen. Rostdatumet ska stå på varje påse.</span><span lang="en">The coffee is roasted in the city below and flown here, so it is weeks old, not months, when you open the bag. Every bag will carry its roast date.</span></p>
     </div>
   </div>
@@ -92,8 +93,9 @@
 </section>
 </main>
 
-<footer class="wrap"><span>Hải Vân Kaffe</span><span>Đà Nẵng → Sverige</span><p class="credit"><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md"><span lang="sv">Foton</span><span lang="en">Photo credits</span></a></p></footer>
+<footer class="wrap"><span data-name>Hải Vân Kaffe</span><span>Đà Nẵng → Sverige</span><p class="credit"><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md"><span lang="sv">Foton</span><span lang="en">Photo credits</span></a></p></footer>
 <script src="../shared/bag.js"></script>
+<script src="../shared/names.js"></script>
 <script src="../shared/story.js"></script>
 <script src="../shared/order.js"></script>
 <script src="../shared/switch.js"></script>

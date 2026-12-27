@@ -16,9 +16,11 @@
 <nav class="jump" aria-label="Sections"><a href="#designs">Designs</a><a href="#bag">One bag</a><a href="#shipping">Shipping</a><a href="#valve">Packaging</a><a href="#year">First year</a><a href="#start">Start-up money</a><a href="#market">Market</a><a href="#rules">Import rules</a><a href="#days">First 90 days</a><a href="#messages">Messages</a><a href="#sources">Sources</a></nav>
 <main>
 <section id="designs">
-  <h2>Four finished designs, one name to pick</h2>
-  <p>All four sell the same two coffees at 169 kr, in Swedish and English. Each name has its own bag. Check trademark and domain before you choose.</p>
-  <div class="designs"><a href="hai-van/"><img src="shots/hai-van.webp" alt="Hải Vân Kaffe website" width="1280" height="800"><h3>Hải Vân Kaffe</h3><p>“Sea and clouds”, the mountain pass by Da Nang. Calm and scenic, the easiest to trust at first sight.</p></a><a href="fika-da/"><img src="shots/fika-da.webp" alt="Fika Đá website" width="1280" height="800"><h3>Fika Đá</h3><p>Swedish fika plus the Vietnamese word for ice. Loud and playful, with a glass you mix yourself.</p></a><a href="rang/"><img src="shots/rang.webp" alt="Rang website" width="1280" height="800"><h3>Rang</h3><p>“To roast” in Vietnamese. Bold and technical, with a bean you roast yourself.</p></a><a href="song-han/"><img src="shots/song-han.webp" alt="Sông Hàn website" width="1280" height="800"><h3>Sông Hàn</h3><p>The river through Da Nang at night. Dark and atmospheric, suited to cafés and gifts.</p></a></div>
+  <h2>Four designs, nine names to try on them</h2>
+  <p>Pick a name and every design changes with it: logo, page title, bags and the story behind the name. Your choice stays when you open a design, where you can also press 1 to 9.</p>
+  <div class="names" id="names" role="group" aria-label="Name to try"></div>
+  <p class="about-name" id="about-name" aria-live="polite"></p>
+  <div class="designs"><a href="hai-van/"><span class="view"><img src="shots/hai-van.webp" alt="Hải Vân Kaffe website" width="1280" height="800"></span><h3>Hải Vân Kaffe</h3><p>“Sea and clouds”, the mountain pass by Da Nang. Calm and scenic, the easiest to trust at first sight.</p></a><a href="fika-da/"><span class="view"><img src="shots/fika-da.webp" alt="Fika Đá website" width="1280" height="800"></span><h3>Fika Đá</h3><p>Swedish fika plus the Vietnamese word for ice. Loud and playful, with a glass you mix yourself.</p></a><a href="rang/"><span class="view"><img src="shots/rang.webp" alt="Rang website" width="1280" height="800"></span><h3>Rang</h3><p>“To roast” in Vietnamese. Bold and technical, with a bean you roast yourself.</p></a><a href="song-han/"><span class="view"><img src="shots/song-han.webp" alt="Sông Hàn website" width="1280" height="800"></span><h3>Sông Hàn</h3><p>The river through Da Nang at night. Dark and atmospheric, suited to cafés and gifts.</p></a></div>
 </section>
 
 <section id="bag">
@@ -124,6 +126,8 @@
 </section>
 </main>
 <script src="shared/bag.js"></script>
+<script src="shared/names.js"></script>
+<script src="plan/picker.js"></script>
 <script src="plan/messages.js"></script>
 <script type="module" src="plan/plan.js"></script>
 </body></html>

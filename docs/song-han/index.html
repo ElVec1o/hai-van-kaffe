@@ -17,13 +17,14 @@
 <link rel="stylesheet" href="style.css">
 <script src="../shared/lang.js"></script>
 </head>
-<body data-photos data-sv="Sông Hàn | Kaffe från staden vid floden" data-en="Sông Hàn | Coffee from the city on the river">
+<body data-photos data-own="Sông Hàn" data-sv="Sông Hàn | Kaffe från staden vid floden" data-en="Sông Hàn | Coffee from the city on the river">
 
-<header><a class="logo" href="#main">Sông Hàn</a><nav><a href="#story"><span lang="sv">Höglandet</span><span lang="en">The highlands</span></a><a href="#dygnet"><span lang="sv">Kaffet</span><span lang="en">Coffee</span></a><a href="#form"><span lang="sv">Beställ</span><span lang="en">Order</span></a><button id="lang" type="button"><span lang="sv">English</span><span lang="en">Svenska</span></button></nav></header>
+<header><a class="logo" href="#main" data-name>Sông Hàn</a><nav><a href="#story"><span lang="sv">Höglandet</span><span lang="en">The highlands</span></a><a href="#dygnet"><span lang="sv">Kaffet</span><span lang="en">Coffee</span></a><a href="#form"><span lang="sv">Beställ</span><span lang="en">Order</span></a><button id="lang" type="button"><span lang="sv">English</span><span lang="en">Svenska</span></button></nav></header>
 <main id="main">
 <section class="hero">
   <img class="night" src="../photos/river.webp" alt="" fetchpriority="high">
   <div class="shimmer" aria-hidden="true"></div>
+  <div class="stand"><div data-bag="Brygg" data-brand="Sông Hàn"></div><div data-bag="Phin" data-brand="Sông Hàn"></div></div>
   <div class="say"><h1><span lang="sv">Kaffe från staden vid floden</span><span lang="en">Coffee from the city on the river</span></h1>
   <p class="lede"><span lang="sv">Odlat i höglandet, rostat i Da Nang där floden Hàn möter havet. I Sverige från 2027.</span><span lang="en">Grown in the highlands, roasted in Da Nang where the Hàn river meets the sea. In Sweden from 2027.</span></p></div>
   <div class="clocks"><p><b id="c1">--:--</b>Da Nang</p><p><b id="c2">--:--</b>Stockholm</p></div>
@@ -40,11 +41,12 @@
   <p><span lang="sv">Därför behöver kaffet inte ligga och vila på rosteriet. Vi försluter påsen och skickar den direkt, och bönorna vilar färdigt på vägen hit.</span><span lang="en">So the coffee doesn’t have to sit and rest at the roastery. We seal the bag and ship it straight away, and the beans finish resting on the way here.</span></p></div>
   <div data-bag="Phin" data-brand="Sông Hàn"></div></div></section>
 <section id="story" class="story"><h2><span lang="sv">Från bergen till floden</span><span lang="en">From the mountains to the river</span></h2></section>
-<section class="river"><p><span lang="sv">Drakbron går över floden mitt i stan. På helgkvällarna sprutar den eld, och folk sitter kvar med sitt kaffe för att se på.</span><span lang="en">The Dragon Bridge crosses the river in the middle of town. On weekend nights it breathes fire, and people stay out with their coffee to watch.</span></p></section>
+<section class="river"><p><span lang="sv">Drakbron går över floden mitt i stan. På helgkvällarna sprutar den eld, och folk sitter kvar med sitt kaffe för att se på.</span><span lang="en">The Dragon Bridge crosses the river in the middle of town. On weekend nights it breathes fire, and people stay out with their coffee to watch.</span></p><div class="about"><h3 data-why><span lang="sv">Uppkallat efter floden</span><span lang="en">Named after the river</span></h3><p data-about><span lang="sv">Sông Hàn är floden genom Da Nang. Sông betyder flod.</span><span lang="en">Sông Hàn is the river through Da Nang. Sông means river.</span></p></div></section>
 <section class="order"><div><h2><span lang="sv">Skicka en förfrågan</span><span lang="en">Send a request</span></h2><p><span lang="sv">Det här är en förfrågan, inte ett köp. Du betalar ingenting nu. Kaféer och restauranger får kilopåsar och eget pris.</span><span lang="en">This is a request, not a purchase. You pay nothing now. Cafés and restaurants get 1 kg bags and their own price.</span></p></div><form id="form"></form></section>
 </main>
-<footer><span>Sông Hàn</span><span>Đà Nẵng → Sverige</span><p class="credit"><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md"><span lang="sv">Foton</span><span lang="en">Photo credits</span></a></p></footer>
+<footer><span data-name>Sông Hàn</span><span>Đà Nẵng → Sverige</span><p class="credit"><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md"><span lang="sv">Foton</span><span lang="en">Photo credits</span></a></p></footer>
 <script src="../shared/bag.js"></script>
+<script src="../shared/names.js"></script>
 <script src="../shared/story.js"></script>
 <script src="../shared/order.js"></script>
 <script src="clock.js"></script>

@@ -17,15 +17,15 @@
 <link rel="stylesheet" href="style.css">
 <script src="../shared/lang.js"></script>
 </head>
-<body data-photos data-sv="Fika Đá | Vietnamesiskt iskaffe till svensk fika" data-en="Fika Đá | Vietnamese iced coffee for Swedish fika">
+<body data-photos data-own="Fika Đá" data-sv="Fika Đá | Vietnamesiskt iskaffe till svensk fika" data-en="Fika Đá | Vietnamese iced coffee for Swedish fika">
 
-<header><a class="logo" href="#main">FIKA ĐÁ</a><nav><a href="#story"><span lang="sv">Historien</span><span lang="en">Story</span></a><a href="#form"><span lang="sv">Beställ</span><span lang="en">Order</span></a><button id="lang" type="button"><span lang="sv">English</span><span lang="en">Svenska</span></button></nav></header>
+<header><a class="logo" href="#main" data-name>FIKA ĐÁ</a><nav><a href="#story"><span lang="sv">Historien</span><span lang="en">Story</span></a><a href="#form"><span lang="sv">Beställ</span><span lang="en">Order</span></a><button id="lang" type="button"><span lang="sv">English</span><span lang="en">Svenska</span></button></nav></header>
 <main id="main">
 <section class="hero">
   <div class="sign" aria-hidden="true"><span>C</span><span>À</span><span class="gap">P</span><span>H</span><span>Ê</span></div>
   <div class="pitch">
     <h1><span lang="sv">Fika, fast på is</span><span lang="en">Fika, but on ice</span></h1>
-    <p><span lang="sv">Đá betyder is. Vi tar hem kaffe rostat i Da Nang för den som vill ha det starkt, sött och kallt. Vi öppnar 2027.</span><span lang="en">Đá means ice. We bring over coffee roasted in Da Nang for people who like it strong, sweet and cold. We open in 2027.</span></p>
+    <p><span data-about><span lang="sv">Đá betyder is.</span><span lang="en">Đá means ice.</span></span> <span lang="sv">Vi tar hem kaffe rostat i Da Nang för den som vill ha det starkt, sött och kallt. Vi öppnar 2027.</span><span lang="en">We bring over coffee roasted in Da Nang for people who like it strong, sweet and cold. We open in 2027.</span></p>
     <a class="btn" href="#form"><span lang="sv">Gör en förfrågan</span><span lang="en">Make a request</span></a>
   </div>
   <div class="mix">
@@ -41,6 +41,7 @@
     <p class="drink" aria-live="polite"><strong id="dname"></strong> <span id="dtext"></span></p>
   </div>
 </section>
+<div class="ticker" aria-hidden="true"><div><b data-name>Fika Đá</b><i>Cà phê sữa đá</i><b data-name>Fika Đá</b><i>Bạc xỉu</i><b data-name>Fika Đá</b><i>Cà phê muối</i></div><div><b data-name>Fika Đá</b><i>Cà phê sữa đá</i><b data-name>Fika Đá</b><i>Bạc xỉu</i><b data-name>Fika Đá</b><i>Cà phê muối</i></div></div>
 <section class="grown"><h2><span lang="sv">Odlat i bergen. Rostat vid havet.</span><span lang="en">Grown in the mountains. Roasted by the sea.</span></h2><svg class="hills" viewBox="0 0 1440 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
   <g class="rays" fill="#ffe9a8"><path d="M0 0L-52-900H52z" transform="rotate(0)"/><path d="M0 0L-52-900H52z" transform="rotate(24)"/><path d="M0 0L-52-900H52z" transform="rotate(48)"/><path d="M0 0L-52-900H52z" transform="rotate(72)"/><path d="M0 0L-52-900H52z" transform="rotate(96)"/><path d="M0 0L-52-900H52z" transform="rotate(120)"/><path d="M0 0L-52-900H52z" transform="rotate(144)"/><path d="M0 0L-52-900H52z" transform="rotate(168)"/><path d="M0 0L-52-900H52z" transform="rotate(192)"/><path d="M0 0L-52-900H52z" transform="rotate(216)"/><path d="M0 0L-52-900H52z" transform="rotate(240)"/><path d="M0 0L-52-900H52z" transform="rotate(264)"/><path d="M0 0L-52-900H52z" transform="rotate(288)"/><path d="M0 0L-52-900H52z" transform="rotate(312)"/><path d="M0 0L-52-900H52z" transform="rotate(336)"/></g>
   <circle class="ball" cx="720" cy="230" r="120" fill="#e2231a" stroke="#1d1210" stroke-width="6"/>
@@ -59,8 +60,9 @@
 <section id="story" class="story"><h2><span lang="sv">Hela historien, en skylt i taget</span><span lang="en">The whole story, one sign at a time</span></h2></section>
 <section class="order"><div><h2><span lang="sv">Vad får det lov att vara?</span><span lang="en">What can we get you?</span></h2><p><span lang="sv">Det här är en förfrågan, inte ett köp. Du betalar ingenting nu. Kaféer och restauranger får kilopåsar och eget pris.</span><span lang="en">This is a request, not a purchase. You pay nothing now. Cafés and restaurants get 1 kg bags and their own price.</span></p></div><form id="form"></form></section>
 </main>
-<footer><span>Fika Đá</span><span>Đà Nẵng → Sverige</span><p class="credit"><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md"><span lang="sv">Foton</span><span lang="en">Photo credits</span></a></p></footer>
+<footer><span data-name>Fika Đá</span><span>Đà Nẵng → Sverige</span><p class="credit"><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md"><span lang="sv">Foton</span><span lang="en">Photo credits</span></a></p></footer>
 <script src="../shared/bag.js"></script>
+<script src="../shared/names.js"></script>
 <script src="../shared/story.js"></script>
 <script src="../shared/order.js"></script>
 <script src="glass.js"></script>

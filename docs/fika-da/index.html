@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fika Đá | Vietnamesiskt iskaffe till svensk fika</title>
+<meta name="description" content="Vietnamesiskt kaffe rostat i Da Nang, för is och kondenserad mjölk.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e2231a'/%3E%3Cpath d='M9 7h14l-2 19H11z' fill='%23fff'/%3E%3Cpath d='M10 15h12l-1 11H11z' fill='%233a1a10'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../shared/base.css">
+<link rel="stylesheet" href="style.css">
+<script src="../shared/lang.js"></script>
+</head>
+<body data-sv="Fika Đá | Vietnamesiskt iskaffe till svensk fika" data-en="Fika Đá | Vietnamese iced coffee for Swedish fika">
+
+<header><a class="logo" href="#main">FIKA ĐÁ</a><nav><a href="#form"><span lang="sv">Beställ</span><span lang="en">Order</span></a><button id="lang" type="button"><span lang="sv">English</span><span lang="en">Svenska</span></button></nav></header>
+<main id="main">
+<section class="hero">
+  <div class="sign" aria-hidden="true"><span>C</span><span>À</span><span class="gap">P</span><span>H</span><span>Ê</span></div>
+  <div class="pitch">
+    <h1><span lang="sv">Fika, fast på is</span><span lang="en">Fika, but on ice</span></h1>
+    <p><span lang="sv">Đá betyder is. Vi tar hem kaffe rostat i Da Nang för den som vill ha det starkt, sött och kallt. Vi öppnar 2027.</span><span lang="en">Đá means ice. We bring over coffee roasted in Da Nang for people who like it strong, sweet and cold. We open in 2027.</span></p>
+    <a class="btn" href="#form"><span lang="sv">Gör en förfrågan</span><span lang="en">Make a request</span></a>
+  </div>
+  <div class="mix">
+    <svg id="glass" viewBox="0 0 260 340" aria-hidden="true">
+      <defs><clipPath id="in"><path d="M34 30H226L204 318Q203 326 194 326H66Q57 326 56 318Z"/></clipPath></defs>
+      <g clip-path="url(#in)"><rect width="260" height="340" fill="#fff"/><rect id="coffee" x="0" y="70" width="260" height="270" fill="#3a1a10"/><rect id="milk" x="0" y="260" width="260" height="80" fill="#fff0c9"/>
+      <g fill="#dff3ff" fill-opacity=".8" stroke="#fff" stroke-width="3"><rect x="62" y="52" width="58" height="58" rx="9" transform="rotate(-14 91 81)"/><rect x="132" y="46" width="58" height="58" rx="9" transform="rotate(11 161 75)"/><rect x="96" y="108" width="54" height="54" rx="9" transform="rotate(24 123 135)"/></g></g>
+      <path d="M34 30H226L204 318Q203 326 194 326H66Q57 326 56 318Z" fill="none" stroke="#1d1210" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M176 8 150 200" stroke="#e2231a" stroke-width="12" stroke-linecap="round"/>
+    </svg>
+    <label for="milkr"><span lang="sv">Hur mycket mjölk?</span><span lang="en">How much milk?</span></label>
+    <input id="milkr" type="range" min="0" max="100" value="35">
+    <p class="drink" aria-live="polite"><strong id="dname"></strong> <span id="dtext"></span></p>
+  </div>
+</section>
+<section class="bags">
+  <article class="b1"><h2>Phin</h2><p><span lang="sv">Mörkrostad robusta med mycket koffein. Den här ska ha is och kondenserad mjölk.</span><span lang="en">Dark-roasted robusta with plenty of caffeine. This is the one for ice and condensed milk.</span></p><p class="tag">139 kr <small>250 g</small></p></article>
+  <article class="b2"><h2>Brygg</h2><p><span lang="sv">Mellanrostad arabica från Cầu Đất. Häll den i bryggaren som vanligt.</span><span lang="en">Medium-roasted arabica from Cầu Đất. Put it in the filter machine as usual.</span></p><p class="tag">139 kr <small>250 g</small></p></article>
+</section>
+<p class="note"><span lang="sv">Planerat sortiment. Priserna är preliminära och inkluderar moms men inte frakt.</span><span lang="en">Planned range. Prices are provisional and include VAT but not delivery.</span></p>
+<section class="how">
+  <h2><span lang="sv">Så gör du</span><span lang="en">How to make it</span></h2>
+  <ol>
+    <li><span lang="sv">Häll kondenserad mjölk i ett glas.</span><span lang="en">Pour condensed milk into a glass.</span></li>
+    <li><span lang="sv">Ställ phinfiltret ovanpå med 20 g kaffe.</span><span lang="en">Set the phin filter on top with 20 g of coffee.</span></li>
+    <li><span lang="sv">Blöt med lite hett vatten. Vänta 30 sekunder.</span><span lang="en">Wet it with a little hot water. Wait 30 seconds.</span></li>
+    <li><span lang="sv">Fyll på till 120 ml. Låt droppa i fem minuter.</span><span lang="en">Top up to 120 ml. Let it drip for five minutes.</span></li>
+    <li><span lang="sv">Rör om och häll över is.</span><span lang="en">Stir and pour over ice.</span></li>
+  </ol>
+</section>
+<section class="order"><div><h2><span lang="sv">Vad får det lov att vara?</span><span lang="en">What can we get you?</span></h2><p><span lang="sv">Det här är en förfrågan, inte ett köp. Du betalar ingenting nu. Kaféer och restauranger får kilopåsar och eget pris.</span><span lang="en">This is a request, not a purchase. You pay nothing now. Cafés and restaurants get 1 kg bags and their own price.</span></p></div><form id="form"></form></section>
+</main>
+<footer>Fika Đá, Đà Nẵng → Sverige</footer>
+<script src="../shared/order.js"></script>
+<script src="glass.js"></script>
+<script src="../shared/switch.js"></script>
+</body>
+</html>

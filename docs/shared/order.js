@@ -4,7 +4,6 @@ const BAG_PRICE = 139;
 
 const T = {
   sv: {
-    title: "Hải Vân Kaffe | Rostat i Da Nang, drucket i Sverige",
     home: "250 g", cafe: "1 kg", send: "Skriv mejlet", copy: "Kopiera förfrågan",
     total: n => `Ungefär ${n} kr inklusive moms, plus frakt`, quote: n => `${n} kg. Vi återkommer med pris.`,
     none: "Välj minst en påse.", subject: "Kaffeförfrågan", greet: "Hej! Jag är intresserad av:",
@@ -13,7 +12,6 @@ const T = {
     failed: "Det gick inte att kopiera. Här är texten:", opened: "Ditt mejlprogram öppnas med förfrågan ifylld."
   },
   en: {
-    title: "Hải Vân Kaffe | Roasted in Da Nang, poured in Sweden",
     home: "250 g", cafe: "1 kg", send: "Write the email", copy: "Copy request",
     total: n => `About ${n} kr including VAT, plus delivery`, quote: n => `${n} kg. We'll reply with a price.`,
     none: "Choose at least one bag.", subject: "Coffee request", greet: "Hi! I'm interested in:",
@@ -24,13 +22,23 @@ const T = {
 };
 
 const $ = id => document.getElementById(id);
+const both = (sv, en) => `<span lang="sv">${sv}</span><span lang="en">${en}</span>`;
+$("form").innerHTML = `
+<fieldset><legend>${both("Jag beställer till", "I'm ordering for")}</legend>
+<label class="pick"><input type="radio" name="who" value="home" checked> ${both("Hemmet", "Home")}</label>
+<label class="pick"><input type="radio" name="who" value="cafe"> ${both("Kafé eller restaurang", "Café or restaurant")}</label></fieldset>
+<div class="qty"><label for="q1">Phin <small class="unit"></small></label><input id="q1" type="number" min="0" max="500" value="1" inputmode="numeric"></div>
+<div class="qty"><label for="q2">Brygg <small class="unit"></small></label><input id="q2" type="number" min="0" max="500" value="1" inputmode="numeric"></div>
+<p class="sum" id="sum" aria-live="polite"></p>
+<button class="btn" type="submit" id="send"></button>
+<p id="status" role="status"></p>`;
 const t = () => T[document.documentElement.lang];
 const who = () => $("form").elements.who.value;
 const qty = id => Math.min(500, Math.max(0, Math.floor(Number($(id).value) || 0)));
 
 function render() {
   const s = t(), n = qty("q1") + qty("q2");
-  document.title = s.title;
+  document.title = document.body.dataset[document.documentElement.lang];
   document.querySelectorAll(".unit").forEach(u => (u.textContent = s[who()]));
   $("send").textContent = CONTACT_EMAIL ? s.send : s.copy;
   $("sum").textContent = !n ? s.none : who() === "home" ? s.total(n * BAG_PRICE) : s.quote(n);

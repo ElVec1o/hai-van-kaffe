@@ -1,19 +1,20 @@
-# Hải Vân Kaffe
-
-Roasted coffee from Da Nang to Sweden. The name is a working name.
+# Da Nang coffee to Sweden
 
 - [BUSINESS_PLAN.md](BUSINESS_PLAN.md): the plan, costs, import checklist and first 90 days
-- [model/model.py](model/model.py): the numbers behind it. Edit and run `python3 model/model.py`
-- [docs/](docs/): the website, in Swedish and English. Plain HTML, no build step
+- [docs/](docs/): the website. Plain HTML, no build step
+  - `index.html`: compare the four designs
+  - `hai-van/`, `fika-da/`, `rang/`, `song-han/`: the designs, in Swedish and English
+  - `calculator/`: bad, normal, best and custom case. The numbers are in `calculator/model.js`
+  - `shared/`: order form, language switch and the design bar
 
-## Run the website
+## Run it locally
 
 ```bash
 python3 -m http.server 4173 --directory docs
 ```
 
-## Before launch
+## After picking a design
 
-1. Set `CONTACT_EMAIL` at the top of `docs/app.js`. Until then the form only copies the request.
-2. Confirm the name, range and prices with the roastery.
-3. To host on GitHub Pages: Settings → Pages → deploy from branch `main`, folder `/docs`. On a free account the repository must be public, which also makes the business plan public.
+1. Move that folder's files to `docs/`, delete the other designs, and remove `shared/switch.js`.
+2. Set `CONTACT_EMAIL` at the top of `docs/shared/order.js`. Until then the form only copies the request.
+3. Confirm the name, range and prices with the roastery.

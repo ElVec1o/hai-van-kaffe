@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee import calculator</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="../fonts/fonts.css"><link rel="stylesheet" href="calculator.css"></head>
+<body>
+<header><a href="../">All designs</a></header>
+<main>
+<h1>What would a year of this earn?</h1>
+<p class="lead">Pick a case, or change any number to make your own. Your own case is saved in this browser.</p>
+<div class="cases" role="radiogroup" aria-label="Scenario" id="cases"></div>
+<div class="cols">
+  <form id="inputs" autocomplete="off"></form>
+  <section class="out" aria-label="Result">
+    <p class="big-label">Result for the year, before tax</p>
+    <p class="big" id="result" aria-live="polite"></p>
+    <p id="verdict"></p>
+    <dl id="facts"></dl>
+    <h2>Where the price of one 250 g bag goes</h2>
+    <table id="split"></table>
+  </section>
+</div>
+<p class="foot">These are estimates. Coffee and freight costs are not quotes yet: replace them when the roastery and a freight company give you real ones. Customers pay for delivery. Assumes 1.2 kg shipped per kg of coffee, 5 kr for each bag and label, 10 kr per kg for café packing, 10 kr per kg for café delivery, and card fees of 2.5% plus 2 kr.</p>
+</main>
+<script type="module" src="page.js"></script>
+</body></html>

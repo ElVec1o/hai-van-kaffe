@@ -1,6 +1,6 @@
 # Business plan: roasted coffee from Da Nang to Sweden
 
-Working name: **Hải Vân Kaffe**, after the pass just north of Da Nang. Check trademark and domain before using it.
+Name not chosen yet: Hải Vân Kaffe, Fika Đá, Rang or Sông Hàn. Check trademark and domain before using one.
 Written 27 December 2026. Amounts in SEK, at 2,475 VND per SEK.
 
 ## The plan in short
@@ -9,7 +9,8 @@ Import small batches of coffee roasted in Da Nang, fly them to Sweden, and sell 
 
 - **Why it can work:** Swedes drink a lot of coffee (CBI puts it at 9.9 kg per person a year), roasted coffee from Vietnam enters the EU at 0% duty instead of 7.5%, and few Swedish shops sell good Vietnamese coffee.
 - **What decides it:** air freight cost, and whether the roastery can trace every lot to the farm plot.
-- **Money:** about 54 SEK contribution per 250 g bag. Break-even is about 2,000 bags a year with no café sales and no salary.
+- **Money:** about 52 SEK left per 250 g bag at a price of 139. Break-even is about 2,100 bags a year with no café sales and no salary.
+- **Price:** 139 is probably too low. The closest competitor charges 179–209. Test 169.
 - **Start small:** roughly 95,000 SEK gets one 200 kg batch to market.
 
 ## Settle this first: the deforestation rule (EUDR)
@@ -42,10 +43,12 @@ Add phin filters later: they sell well as a kit and have no roast date.
 2. **Home brewers** who buy speciality coffee online.
 3. **People who have travelled in Vietnam,** and gift buyers.
 
-| Competitor | Price seen |
+| Competitor, 250 g | Price seen, SEK |
 |---|---|
-| Johan & Nyström, 250 g seasonal whole beans | 110–129 |
-| TRAN Coffee Lab, Stockholm: Vietnamese robusta, also roasted in Vietnam | from 179 (bag size not checked) |
+| Johan & Nyström, Christmas blend | 118–130 |
+| Gringo Nordic, Ethiopia and El Salvador | 159–209 |
+| Drop Coffee and Kafferäven, single origins | 209–250 |
+| TRAN Coffee Lab, Stockholm: Vietnamese robusta, also roasted in Vietnam | 179, whole beans 209 |
 
 TRAN is the direct competitor. Buy its coffee and taste it against yours. The difference to aim for is a visible roast date, an arabica for filter brewers, and café supply.
 
@@ -58,37 +61,51 @@ TRAN is the direct competitor. Buy its coffee and taste it against yours. The di
 | Customs agent and lab test, spread over 200 kg | 5.6 |
 | Bag and label | 5.0 |
 | Duty, with proof of origin | 0 |
-| **Landed cost** | **59.5** |
+| Unsold or damaged, 3% | 1.8 |
+| **Landed cost** | **61.4** |
 | Price excl. 6% VAT | 131.1 |
 | Card fees, picking and packing | 17.5 |
-| **Left per bag** | **54.1** |
+| **Left per bag** | **52.2** |
 
-The customer pays delivery. A café kilo lands at about 228 and leaves about 82.
+The customer pays delivery. A café kilo leaves about 74.
 
-Coffee prices come from one undated Vietnamese price list, **not from your roastery**. Freight, packing, handling, café price and fixed costs are estimates. Replace them with real quotes in [`model/model.py`](model/model.py).
+### Where these prices come from
+
+- **139 per bag and 320 per café kilo are my proposals,** not quotes. 139 was set a little above Johan & Nyström's blend, then checked against cost. Later price checks (table above) suggest it is too low. No Swedish café price list was found to check 320 against.
+- **Coffee, 124 per kg,** is the average of roasted robusta (234,000 VND) and Cầu Đất arabica (378,000 VND) from one undated price list that came up in a web search. The supplier could not be identified and the document could not be opened to check. **It is not your roastery's price.**
+- **Freight, packing, customs, lab and fixed costs are estimates.**
+
+Change any of them in the [calculator](docs/calculator/); its numbers live in [`model.js`](docs/calculator/model.js).
 
 ### Freight is the main risk
 
 | Air freight per kg | Left per bag | Left per café kilo |
 |---|---|---|
-| 40 | 60 | 106 |
-| **60 (assumed)** | **54** | **82** |
-| 90 | 45 | 46 |
-| 120 | 36 | 10 |
+| 40 | 58 | 99 |
+| **60 (assumed)** | **52** | **74** |
+| 90 | 43 | 37 |
+| 120 | 34 | 0 |
 
 Above roughly 90 per kg, café sales stop being worth it. Sea freight is cheaper but takes weeks from the roast's freshness, so keep it for phin filters and packaging.
 
 ## First year
 
-| | Low | Base | High |
+| | Bad | Normal | Best |
 |---|---|---|---|
 | 250 g bags | 1,200 | 3,000 | 6,000 |
 | Café kilos | 240 | 900 | 2,400 |
-| Total coffee | 540 kg | 1,650 kg | 3,900 kg |
-| Revenue excl. VAT | 234,000 | 681,000 | 1,555,000 |
-| Result before salary and tax | −23,000 | 128,000 | 413,000 |
+| Bag price | 129 | 139 | 169 |
+| Café price per kg | 290 | 320 | 340 |
+| Coffee cost per kg | 150 | 124 | 110 |
+| Air freight per kg | 90 | 60 | 45 |
+| Unsold or damaged | 10% | 3% | 1% |
+| Shipment size | 100 kg | 200 kg | 400 kg |
+| Revenue excl. VAT | 216,000 | 681,000 | 1,773,000 |
+| **Result before salary and tax** | **−107,000** | **116,000** | **786,000** |
 
-Fixed costs are set at 9,000 a month. These are scenarios, not forecasts. Even the base case is a side income, not a full salary.
+In the bad case every café kilo loses money. In the normal case, a bag price of 169 instead of 139 would lift the result to about 198,000, if sales stayed the same.
+
+Fixed costs are set at 9,000 a month. These are scenarios, not forecasts. Even the normal case is a side income, not a full salary.
 
 ### Money needed to start
 
@@ -143,7 +160,7 @@ Price and currency, minimum order, roast date no more than 5 days before dispatc
 - Food VAT: [Riksdag decision](https://www.riksdagen.se/en/news/articles/2026/feb/25/temporarily-reduced-vat-on-food_cmsd274f5ec-c794-4c1f-8eaf-7811a27dfcb5en/)
 - Ochratoxin A: [Eurofins](https://www.eurofins.com/en-de/food-testing/news/maximum-levels-for-ochratoxin-a-in-food/)
 - Market: [CBI, Scandinavia](https://cbi.eu/market-information/coffee/scandinavia/market-potential)
-- Shop prices: [Johan & Nyström at Nybryggt](https://nybryggt.nu/julkaffe/johan-nystrom-julkaffe-2026-kaffebonor-250g), [Delitea](https://www.delitea.se/bryggkaffe-hela-bonor), [Kaffe.se](https://www.kaffe.se/kaffe_produkt.php?products_id=301), [TRAN Coffee Lab](https://trancoffeelab.com/en)
+- Shop prices, seen 27 December 2026: [Baristashopen](https://www.baristashopen.se/kaffe/kaffebonor/), [TRAN Coffee Lab](https://trancoffeelab.com/en/product/no-regrets-horse-coffee)
 - Food registration for online sales: [Malmö stad](https://malmo.se/For-foretag-och-verksamheter/Forsaljning-av-livsmedel/Starta-och-driva-livsmedelsverksamhet/Starta-livsmedelsverksamhet/E-handel-med-livsmedel.html)
 
 EORI, packaging responsibility, the label list and the EUDR data list are from general knowledge, not checked against the authorities for this plan. Confirm them, and the company-age rule, before the first order.

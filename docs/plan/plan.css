@@ -53,3 +53,14 @@ dl{margin:1rem 0 0}dl div{display:flex;justify-content:space-between;gap:1rem;pa
   .steps li{grid-template-columns:1fr;gap:.2rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.designs{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem 2rem;margin-top:2.4rem}.designs a{text-decoration:none}
+.designs img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 0 0 1px #0002,0 14px 34px #12352e2e;transition:transform .25s}.designs a:hover img{transform:translateY(-5px)}
+.designs h3{font-size:1.7rem;margin:1.1rem 0 0}.designs a:hover h3{text-decoration:underline}.designs p{margin:.3rem 0}
+.mail{display:grid;grid-template-columns:15rem 1fr;gap:1.5rem 2.5rem;margin-top:2.2rem;align-items:start}
+.who-to{display:flex;flex-direction:column}.who-to button{font:inherit;font-weight:600;text-align:left;color:#fff;background:none;border:0;border-top:1px solid #ffffff3d;padding:.9rem 0;cursor:pointer}
+.who-to button:hover{color:#bfe3ab}.who-to [aria-selected=true]{color:#bfe3ab}.who-to small{display:block;font-weight:400;color:#fff}
+.sheet{background:#fff;color:var(--ink);border-radius:8px;padding:clamp(1.2rem,3vw,2.2rem)}.subject{font-weight:600;margin:0 0 1rem;padding-bottom:1rem;border-bottom:1px solid var(--line);max-width:none}
+.sheet pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 1.4rem;max-width:46rem}
+.sheet button{font:inherit;font-weight:600;background:var(--red);color:#fff;border:0;border-radius:8px;padding:.8rem 1.3rem;cursor:pointer}.sheet button:hover{background:#9b0d24}#copied{margin-left:1rem}
+.sheet :focus-visible{outline-color:var(--red)}
+@media(max-width:700px){.designs,.mail{grid-template-columns:1fr}.who-to button{padding:.7rem 0}}

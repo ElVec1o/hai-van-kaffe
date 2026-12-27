@@ -16,6 +16,7 @@ function roast() {
   $id("bb").style.fill = `rgb(${a[1].map((v, n) => Math.round(v + (z[1][n] - v) * f)).join()})`;
   const grow = 0.86 + 0.2 * Math.min(1, m / 11);
   $id("bigbean").style.transform = `rotate(${28 + m * 14}deg) scale(${grow})`;
+  $id("round").setAttribute("gradientTransform", `rotate(${-28 - m * 14} .5 .5)`);   // keep the light in one place
   $id("seam").style.strokeWidth = m >= 9 ? 17 : 9;
   $id("heat").style.opacity = 0.15 + m / 17;
   const sv = document.documentElement.lang === "sv", t = a[sv ? 2 : 3];

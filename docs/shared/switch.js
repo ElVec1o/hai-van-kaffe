@@ -8,6 +8,6 @@ if (window === window.top) {
   .design-bar a{color:#fff;text-decoration:none;padding:10px 11px;border-radius:7px}.design-bar a:hover{background:#444}
   .design-bar a[aria-current]{background:#fff;color:#111}
   body{padding-bottom:64px}@media(max-width:480px){.design-bar{font-size:13px}.design-bar a{padding:10px 8px}}</style>` +
-    `<a href="../">All</a>` + sites.map(([d, n]) => `<a href="../${d}/"${location.pathname.includes(`/${d}/`) ? ' aria-current="page"' : ""}>${n}</a>`).join("");
+    `<a href="../#designs">All</a>` + sites.map(([d, n]) => `<a href="../${d}/"${location.pathname.includes(`/${d}/`) ? ' aria-current="page"' : ""}>${n}</a>`).join("");
   document.body.append(bar);
 }

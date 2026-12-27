@@ -1,32 +1,129 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Pick a design | Da Nang coffee</title><meta name="robots" content="noindex">
-<link rel="stylesheet" href="fonts/fonts.css">
-<style>
-:root{color-scheme:light}*{box-sizing:border-box}
-body{margin:0;background:#fff;color:#17211f;font:400 1.05rem/1.5 BVP,system-ui,sans-serif}
-main{width:min(1240px,100% - 2rem);margin:auto;padding:2.5rem 0 4rem}
-h1,h2{font-family:Familjen,sans-serif;letter-spacing:-.02em;margin:0;line-height:1.05}
-h1{font-size:clamp(2.2rem,5vw,3.6rem)}
-p{margin:.5rem 0;max-width:38rem}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem 2rem;margin:2.2rem 0 3rem}
-.card{display:block;color:inherit;text-decoration:none;min-width:0}
-.view{position:relative;display:block;aspect-ratio:16/10;overflow:hidden;border-radius:12px;border:1px solid #bcc8c5;container-type:inline-size}
-.view iframe{position:absolute;inset:0 auto auto 0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.45));pointer-events:none}
-.card h2{font-size:1.7rem;margin-top:.9rem}.card:hover h2{text-decoration:underline;text-underline-offset:.2em}
-:focus-visible{outline:3px solid #e39a00;outline-offset:4px;border-radius:12px}
-.calc{display:inline-block;background:#0b3a40;color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:.9rem 1.3rem}.calc:hover{background:#15545c}.more{display:flex;flex-wrap:wrap;gap:.8rem}
-@media(max-width:760px){.grid{grid-template-columns:1fr}}
-</style></head><body><main>
-<h1>Four names, four designs</h1>
-<p>Same two coffees and prices in each, so you're only comparing the look and the name. Every site has a bar at the bottom for jumping between them.</p>
-<div class="grid">
-<a class="card" href="hai-van/"><span class="view"><iframe src="hai-van/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Hải Vân Kaffe</h2><p>“Sea and clouds”, the mountain pass by Da Nang. Calm, with misty mountain photos.</p></a>
-<a class="card" href="fika-da/"><span class="view"><iframe src="fika-da/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Fika Đá</h2><p>Swedish fika plus the Vietnamese word for ice. Loud street-sign look, with a glass you can mix.</p></a>
-<a class="card" href="rang/"><span class="view"><iframe src="rang/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Rang</h2><p>“To roast” in Vietnamese. Bold and technical, built around a roast curve.</p></a>
-<a class="card" href="song-han/"><span class="view"><iframe src="song-han/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Sông Hàn</h2><p>The river through Da Nang, photographed at night. Dark and atmospheric.</p></a>
-</div>
-<p class="more"><a class="calc" href="plan/">Read the business plan</a> <a class="calc" href="calculator/">Open the profit calculator</a></p>
+<title>Da Nang coffee: plan and drafts</title><meta name="robots" content="noindex">
+<meta name="description" content="Business plan, four website designs and ready-to-send messages for importing coffee from Da Nang to Sweden.">
+<link rel="stylesheet" href="fonts/fonts.css"><link rel="stylesheet" href="shared/valve.css"><link rel="stylesheet" href="plan/plan.css"></head>
+<body>
+<header class="hero">
+  <div class="intro">
+    <nav class="up"><a href="#designs">Website designs</a><a href="#messages">Messages</a><a href="calculator/">Calculator</a></nav>
+    <h1>Coffee roasted in Da Nang, sold in Sweden</h1>
+    <p>Fly in small batches, sell 250 g bags online at 169 kr and kilo bags to cafés. Starting takes about 100,000 kr. A normal first year leaves about <b data-n="normal.result"></b> before pay and tax.</p>
+    <p class="stop"><b>First, get the farm plot coordinates.</b> Without them the EU deforestation rule stops the coffee at the border.</p>
+  </div>
+  <img src="photos/cherries.webp" alt="Ripe red coffee cherries on a branch" fetchpriority="high">
+</header>
+<nav class="jump" aria-label="Sections"><a href="#designs">Designs</a><a href="#bag">One bag</a><a href="#shipping">Shipping</a><a href="#valve">Packaging</a><a href="#year">First year</a><a href="#start">Start-up money</a><a href="#market">Market</a><a href="#rules">Import rules</a><a href="#days">First 90 days</a><a href="#messages">Messages</a><a href="#sources">Sources</a></nav>
+<main>
+<section id="designs">
+  <h2>Four finished designs, one name to pick</h2>
+  <p>All four sell the same two coffees at 169 kr, in Swedish and English. Each name has its own bag. Check trademark and domain before you choose.</p>
+  <div class="designs"><a href="hai-van/"><img src="shots/hai-van.webp" alt="Hải Vân Kaffe website" width="1280" height="800"><h3>Hải Vân Kaffe</h3><p>“Sea and clouds”, the mountain pass by Da Nang. Calm and scenic, the easiest to trust at first sight.</p></a><a href="fika-da/"><img src="shots/fika-da.webp" alt="Fika Đá website" width="1280" height="800"><h3>Fika Đá</h3><p>Swedish fika plus the Vietnamese word for ice. Loud and playful, with a glass you mix yourself.</p></a><a href="rang/"><img src="shots/rang.webp" alt="Rang website" width="1280" height="800"><h3>Rang</h3><p>“To roast” in Vietnamese. Bold and technical, with a bean you roast yourself.</p></a><a href="song-han/"><img src="shots/song-han.webp" alt="Sông Hàn website" width="1280" height="800"><h3>Sông Hàn</h3><p>The river through Da Nang at night. Dark and atmospheric, suited to cafés and gifts.</p></a></div>
+</section>
+
+<section id="bag">
+  <h2>Each bag leaves <span data-n="normal.bagLeft"></span></h2>
+  <p>Where 169 kr goes when a customer buys one 250 g bag online. The customer pays delivery on top.</p>
+  <div class="split" id="split"></div>
+  <p>A kilo sold to a café at 320 kr leaves <b data-n="normal.cafeLeft"></b>. Bags carry the business; cafés add volume.</p>
+</section>
+
+<section id="shipping" class="deep"><div>
+  <h2>Air freight costs about 80 kr a kilo, door to door</h2>
+  <p>For one 200 kg batch, which weighs about 240 kg with bags and boxes. No company has given a quote yet: these come from published prices.</p>
+  <div class="modes" id="modes"></div>
+  <div class="cols">
+    <div><h3>How 80 kr adds up</h3>
+      <table><tbody>
+        <tr><td>Vietnam to Europe, USD 6 a kilo</td><td>64 kr</td></tr>
+        <tr><td>Pickup, export papers, Swedish delivery (estimate)</td><td>13 kr</td></tr>
+        <tr><td>Arlanda terminal handling</td><td>2 kr</td></tr>
+        <tr class="sum"><td>Rounded up</td><td>80 kr</td></tr></tbody></table>
+      <p>The market index was USD 5.34 a kilo on 16 November 2026, near a peak-season high. Small shippers normally pay more than the index.</p></div>
+    <div><h3>What freight does to the margin</h3><table id="freight"></table></div>
+  </div>
+  <div class="cols">
+    <div><h3>Be the importer yourself</h3><p>Parcel services that include import tax often clear goods in their own name. Then you lack the papers for the deforestation rule, the 0% duty and the VAT refund.</p></div>
+    <div><h3>Test sea freight later</h3><p>Send 20 kg by sea and taste it blind against an air batch. If seven weeks at sea holds up, freight near 30 kr would add about <b data-n="sea"></b> to a normal year.</p></div>
+  </div></div>
+</section>
+
+<section id="valve" class="seal"><img src="photos/beans.webp" alt="" loading="lazy"><div>
+  <div><h2>The valve means no waiting</h2>
+  <p>Fresh coffee gives off carbon dioxide for days. The one-way valve lets it out and keeps air from getting in, so bags can be sealed on roast day and leave Da Nang at once.</p>
+  <p>It saves the days other coffee spends resting at the roastery. It slows staling but doesn’t stop it, which is why the first batches fly.</p></div>
+  <div data-bag="Phin" data-brand="Name not chosen"></div></div>
+</section>
+
+<section id="year">
+  <h2>A normal year earns, a bad year loses</h2>
+  <p>Before your own pay and tax, with 9,000 kr a month in fixed costs. These are scenarios, not forecasts.</p>
+  <div class="years" id="years"></div>
+  <p>With no café sales at all, a normal year breaks even at about <b data-n="even"></b> bags. <a href="calculator/">Try your own numbers in the calculator</a>.</p>
+</section>
+
+<section id="start" class="red"><div>
+  <h2>100,000 kr gets the first batch to market</h2>
+  <div class="money" id="money"></div>
+</div></section>
+
+<section id="market">
+  <h2>169 kr sits just under the closest rival</h2>
+  <p>TRAN Coffee Lab in Stockholm sells Vietnamese robusta, also roasted in Vietnam. Beat it with a visible roast date, an arabica for filter machines, and café supply.</p>
+  <div class="prices" id="prices"></div>
+  <p class="small">Prices for 250 g, seen 27 December 2026.</p>
+  <h3>Who buys first</h3>
+  <ol class="who"><li><b>Vietnamese restaurants and cafés.</b> They already serve cà phê sữa đá, and a few accounts give steady volume.</li><li><b>Home brewers</b> who buy speciality coffee online.</li><li><b>People who have travelled in Vietnam,</b> and gift buyers.</li></ol>
+</section>
+
+<section id="rules" class="deep"><div>
+  <h2>Farm plot data decides whether you can ship</h2>
+  <div class="cols"><div><p>The EU deforestation rule (EUDR) covers roasted coffee from 30 December 2026. Some small firms get until 30 June 2027, but guides say only those set up by the end of 2024. Assume it applies from your first shipment.</p></div>
+  <div><p>For every lot the roastery must supply:</p><ul><li>Coordinates of the farm plots</li><li>Harvest dates and quantities</li><li>Evidence of legal production, on land not deforested after 2020</li></ul></div></div>
+  <h3>Every shipment also needs</h3>
+  <ul class="checks"><li>EUDR statement filed before customs</li><li>Proof of origin, for 0% duty instead of 7.5%. The exporter can declare it on the invoice up to €6,000</li><li>Lab report: ochratoxin A at or below 3.0 µg/kg</li><li>Swedish label with importer, lot number, origin and best before</li><li>Commodity code 0901 21 confirmed</li><li>No organic claims without EU certification</li></ul>
+  <h3>Before the first sale</h3>
+  <ul class="checks"><li>Company, VAT and EORI number</li><li>Food business registered with the municipality</li><li>Packaging producer responsibility checked</li></ul>
+  <p>Food VAT is 6% until 31 December 2027, then due back at 12%. That costs about 9 kr a bag.</p></div>
+</section>
+
+<section id="days">
+  <h2>The first 90 days</h2>
+  <ol class="steps">
+    <li><b>Weeks 1–2</b><div>Get the roastery’s export price, minimum order and plot data. Get three freight quotes.<em>Go on if plot data exists and freight is under 100 kr a kilo, door to door.</em></div></li>
+    <li><b>Weeks 3–5</b><div>Fly in 5–10 kg of samples. Run the lab test. Taste with 10 cafés and restaurants.<em>Go on if the lab passes and 3 cafés say they’d order.</em></div></li>
+    <li><b>Weeks 4–7</b><div>Register the company and food business. Finish labels.<em>Go on when registrations are done.</em></div></li>
+    <li><b>Weeks 8–10</b><div>Order the first 200 kg.<em>Go on when deposit terms are in writing.</em></div></li>
+    <li><b>Weeks 11–13</b><div>Deliver to cafés first, then open online sales.<em>Reorder when half the batch is sold.</em></div></li>
+  </ol>
+  <h3>Agree with the roastery in writing</h3>
+  <p>Price and currency, minimum order, bags sealed on roast day and sent within 2 days, who pays if a lab test or customs check fails, plot data for every lot, and Swedish exclusivity for 12 months.</p>
+</section>
+
+<section id="messages" class="deep"><div>
+  <h2>Four messages ready to send</h2>
+  <p>Drafts only: nothing has been sent. Fill in the parts in [brackets]. Have a Vietnamese speaker read the Vietnamese one first.</p>
+  <div class="mail"><div class="who-to" role="tablist" aria-label="Messages" id="mailtabs"></div>
+  <div class="sheet" role="tabpanel" id="sheet" tabindex="0"><p class="subject" id="subject"></p><pre id="body"></pre><button type="button" id="copy">Copy message</button><span id="copied" role="status"></span></div></div></div>
+</section>
+
+<section id="sources">
+  <h2>What these numbers rest on</h2>
+  <p>The coffee price, 124 kr a kilo, comes from one undated price list for other Vietnamese coffee. It is not your roastery’s price. The 320 kr café price is a proposal. Packing, customs, lab and fixed costs are estimates.</p>
+  <ul class="links">
+    <li>Air: <a href="https://vucargo.com/en/prices/">VU Cargo</a>, <a href="https://fnm-vietnam.com/shipping-from-vietnam-to-europe/">FNM Vietnam</a>, <a href="https://freightvietnam.com/air-freight-rates-vietnam/">Freight Vietnam</a> and <a href="https://www.tacindex.com/">TAC Index</a>. The last two were seen in search results only</li>
+    <li>Courier: <a href="https://antinphat.net/van-chuyen-ca-phe-hat-di-thuy-dien-bao-thue.html">ATP, coffee to Sweden</a>, <a href="https://nhatminhexpress.com/gui-hang-di-chau-au/">Nhat Minh Express</a></li>
+    <li>Sea: <a href="https://vestalshipping.com.vn/dich-vu-van-chuyen-hang-duong-bien-di-thuy-dien/">Vestal, Da Nang to Stockholm (2023)</a>, <a href="https://fnm-vietnam.com/freight-vietnam-france-rates-transit-times-duties-taxes/">FNM, Vietnam to France</a>, <a href="https://suaidglobal.com/insights/lcl-charges-fees-explained/">Suaid Global on arrival charges</a></li>
+    <li>Arlanda: <a href="https://www.wfs.aero/wp-content/uploads/2022/08/2025-ARN-THC-Tariffs.pdf">WFS handling tariff, 2025</a></li>
+    <li>Freshness: <a href="https://sca.coffee/sca-news/2012/02/15/what-is-the-shelf-life-of-roasted-coffee-a-literature-review-on-coffee-staling">Specialty Coffee Association review</a></li>
+    <li>Rules: <a href="https://green-forum.ec.europa.eu/nature-and-biodiversity/deforestation-regulation-implementation_en">EU deforestation rule</a>, <a href="https://trade.ec.europa.eu/access-to-markets/en/content/eu-vietnam-free-trade-agreement">EU–Vietnam trade agreement</a>, <a href="https://www.riksdagen.se/en/news/articles/2026/feb/25/temporarily-reduced-vat-on-food_cmsd274f5ec-c794-4c1f-8eaf-7811a27dfcb5en/">food VAT</a>, <a href="https://www.eurofins.com/en-de/food-testing/news/maximum-levels-for-ochratoxin-a-in-food/">ochratoxin A</a></li>
+    <li>Shop prices: <a href="https://www.baristashopen.se/kaffe/kaffebonor/">Baristashopen</a>, <a href="https://trancoffeelab.com/en/product/no-regrets-horse-coffee">TRAN Coffee Lab</a></li>
+  </ul>
+  <p><a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/BUSINESS_PLAN.md">Full written plan with every source</a> · <a href="https://github.com/ElVec1o/hai-van-kaffe/blob/main/docs/photos/CREDITS.md">Photo credits</a></p>
+  <p class="small">Written 27 December 2026, at 2,475 VND and about 10.6 SEK per USD. EORI, packaging, label and EUDR data lists are from general knowledge: confirm them with the authorities before ordering.</p>
+</section>
 </main>
-<script>const fit=()=>document.querySelectorAll(".view").forEach(v=>v.style.setProperty("--s",v.clientWidth/1280));fit();addEventListener("resize",fit)</script>
+<script src="shared/bag.js"></script>
+<script src="plan/messages.js"></script>
+<script type="module" src="plan/plan.js"></script>
 </body></html>

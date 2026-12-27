@@ -1,3 +1,4 @@
+:root{--bag-font:Bricolage}
 :root{--rule:#b9cfcb;--c1:#dcebe8;--c2:#a5cbc6;--c3:#4d8f8e;--c4:#0b3a40;--c5:#ffd84d;--c6:#2b6a4e;--deep:#0b3a40;--sea:#4d8f8e;--mist:#cfe3df;--pale:#f3f8f7;--milk:#ffd84d;--ink:#10292c;--red:#c8372d;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:3.85rem}

@@ -5,6 +5,7 @@ All photos are CC0 (public domain dedication): free to use commercially, no attr
 | File | What it shows | By | Source |
 |---|---|---|---|
 | mountains, mountains-s | Rice field and mountains in Vietnam, place not given. A power line was retouched out | weiko | [WordPress Photos](https://wordpress.org/photos/photo/74367b3179/) |
+| mountains-cut | Same photo as mountains, sky removed | weiko | [WordPress Photos](https://wordpress.org/photos/photo/74367b3179/) |
 | river | Da Nang and the Hàn river at night | vgnavada | [WordPress Photos](https://wordpress.org/photos/photo/21468bab1d/) |
 | bana | The stone hand at Bà Nà Hills, Da Nang | hardeepasrani | [WordPress Photos](https://wordpress.org/photos/photo/29674f1018/) |
 | coffee | Coconut coffee and salt coffee in Hanoi | vgnavada | [WordPress Photos](https://wordpress.org/photos/photo/568bab0b31/) |

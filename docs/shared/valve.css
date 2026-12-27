@@ -1,6 +1,6 @@
 /* Photo additions shared by the photo designs: bags, valve section, captions. */
-[data-bag] svg{display:block;width:100%;height:auto;overflow:visible}
-[data-bag] text{font-family:var(--bag-font,BVP),sans-serif}
+[data-bag] svg svg{overflow:hidden}[data-bag]>svg{display:block;width:100%;height:auto;overflow:visible}
+[data-bag] text{font-family:BVP,sans-serif}[data-bag] .bag-name{font-family:var(--bag-font,BVP),sans-serif}
 .photo{margin:0;position:relative}.photo img{display:block;width:100%;aspect-ratio:6/5;object-fit:cover;border-radius:var(--art-r,14px)}
 .photo figcaption{font-size:.86rem;opacity:.85;margin-top:.5rem}
 .seal{position:relative;overflow:hidden;background:#17100c;color:#fff}

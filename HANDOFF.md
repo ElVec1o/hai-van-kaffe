@@ -24,10 +24,12 @@ You can read and copy all of this without an account. You can't change the live 
 ```bash
 git clone https://github.com/ElVec1o/hai-van-kaffe.git
 cd hai-van-kaffe
-python3 -m http.server 4173 --directory docs
+python3 serve.py
 ```
 
-Open http://localhost:4173. Plain HTML, CSS and JavaScript: nothing to install or build, and fonts and photos are included. Use the server rather than opening the files directly, because the plan and calculator pages don't work from `file://`.
+Open http://localhost:4173. Plain HTML, CSS and JavaScript: nothing to install or build, and fonts and photos are included. Use the server rather than opening the files directly, because the plan and calculator pages don't work from `file://`. `serve.py` needs only Python 3. Plain `python3 -m http.server` can drop files on these pages, which shows up as missing images or buttons; reload if you see that.
+
+The live site also has a small "Powered by Netlify" badge and a comment in the HTML. The host adds those; everything else is identical.
 
 If the zip came with a `SHA256SUMS` file, `shasum -a 256 -c SHA256SUMS` (Mac) or `sha256sum -c SHA256SUMS` (Linux) confirms every file is identical to the original.
 

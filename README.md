@@ -14,7 +14,7 @@
 ## Run it locally
 
 ```bash
-python3 -m http.server 4173 --directory docs
+python3 serve.py
 ```
 
 ## After picking a design

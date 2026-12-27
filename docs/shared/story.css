@@ -1,0 +1,62 @@
+/* Tabbed story: structure and illustration motion. Each site styles the look. */
+.tabs{display:flex;overflow-x:auto;scrollbar-width:none;position:relative}
+.tabs button{flex:none;cursor:pointer;background:none;border:0;color:inherit;font:inherit;white-space:nowrap}
+.panel{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.panel[hidden]{display:none}
+.words>p{margin:.9rem 0;max-width:36rem}
+.words h3{font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.1}
+.facts{margin:1.4rem 0 0}
+.facts div{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding:.55rem 0;border-top:1px solid var(--rule)}
+.facts dt,.facts dd{margin:0}.facts dd{font-weight:600}
+.recipe{padding:.9rem 0;border-top:1px solid var(--rule)}.recipe:first-of-type{margin-top:1rem}
+.recipe h4{margin:0 0 .2rem;font-size:1.15rem}.recipe p{margin:0;max-width:36rem}
+details{border-top:1px solid var(--rule)}details:first-of-type{margin-top:1rem}
+summary{cursor:pointer;font-weight:600;padding:.75rem 0}details p{margin:0 0 1rem;max-width:36rem}
+.art{width:100%;height:auto;display:block;border-radius:var(--art-r,14px)}
+.c1{fill:var(--c1)}.c2{fill:var(--c2)}.c3{fill:var(--c3)}.c4{fill:var(--c4)}.c5{fill:var(--c5)}.c6{fill:var(--c6)}
+.art text{font:600 22px BVP,sans-serif;fill:var(--c1)}
+.art-trip text{paint-order:stroke;stroke:var(--c4);stroke-width:7px;stroke-linejoin:round}
+.mist{fill:var(--mist-c,#fff);opacity:.5}
+.rows path{fill:none;stroke:var(--c6);stroke-width:17;stroke-linecap:round;stroke-dasharray:0 23}
+.twig{fill:none;stroke:var(--c4);stroke-width:9}.vein{stroke:var(--c1);stroke-width:2;opacity:.5}
+.cherry,.heap circle,.cherry-fall{fill:#c92a1e;stroke:var(--c1);stroke-width:2}
+.weave{stroke:var(--c5);stroke-width:4;stroke-dasharray:14 8;fill:none}
+.bean{fill:#6b3a1f}.crease{fill:none;stroke:#2d150a;stroke-width:3}
+.flames path{fill:var(--c5);transform-box:fill-box;transform-origin:50% 100%}
+.route{fill:none;stroke:var(--c5);stroke-width:5;stroke-linecap:round;stroke-dasharray:2 14}
+.plane{offset-path:path("M92 268C140 60 330 40 392 262");offset-distance:55%}
+.steam path{fill:none;stroke:var(--mist-c,#fff);stroke-width:6;stroke-linecap:round;opacity:.7}
+.drop circle,.fill{fill:#3a1a10}.milk{fill:#fff0c9}.glass{fill:none;stroke:var(--c4);stroke-width:7;stroke-linejoin:round}
+@media(prefers-reduced-motion:no-preference){
+  .m1{animation:drift 16s ease-in-out infinite alternate}.m2{animation:drift 22s ease-in-out infinite alternate-reverse}
+  .rise{animation:rise 9s ease-in-out infinite alternate}
+  .sway{animation:sway 7s ease-in-out infinite alternate;transform-origin:0 100px}
+  .cherry{animation:ripen 9s linear calc(var(--i)*-1.3s) infinite}
+  .cherry-fall{animation:fall 3s cubic-bezier(.5,0,.9,.6) infinite}
+  .drum{animation:turn 7s linear infinite;transform-origin:240px 190px}
+  .drum .bean{animation:brown 14s linear infinite alternate}
+  .flames path{animation:flick .7s ease-in-out calc(var(--i)*-.23s) infinite alternate}
+  .plane{animation:fly 7s ease-in-out infinite}
+  .steam path{animation:steam 3.5s ease-in-out infinite alternate}.steam path:nth-child(2){animation-delay:-1.4s}
+  .drop circle{animation:drip 1.4s ease-in calc(var(--i)*-.7s) infinite}
+  .fill{transform-origin:0 328px;animation:pour 9s ease-out infinite alternate}
+  .panel:not([hidden]) .words{animation:swap .45s cubic-bezier(.2,.7,.2,1)}
+  @supports(animation-timeline:view()){
+    .reveal{animation:up linear both;animation-timeline:view();animation-range:entry 0% entry 55%}
+  }
+}
+@keyframes drift{from{transform:translateX(-55px)}to{transform:translateX(55px)}}
+@keyframes rise{from{transform:translateY(26px)}to{transform:translateY(-14px)}}
+@keyframes sway{from{transform:rotate(-1.4deg)}to{transform:rotate(1.4deg)}}
+@keyframes ripen{0%,8%{fill:#6f9a3a}35%{fill:#e0b43a}60%,100%{fill:#c92a1e}}
+@keyframes fall{0%,35%{transform:none;opacity:1}85%{transform:translateY(112px);opacity:1}86%,100%{transform:translateY(112px);opacity:0}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes brown{from{fill:#9aa35a}35%{fill:#c69a4b}to{fill:#4a2413}}
+@keyframes flick{from{transform:scaleY(.75)}to{transform:scaleY(1.2) skewX(-5deg)}}
+@keyframes fly{from{offset-distance:0%}85%,to{offset-distance:100%}}
+@keyframes steam{from{transform:translateY(7px);opacity:.25}to{transform:translateY(-5px);opacity:.8}}
+@keyframes drip{from{transform:none}to{transform:translateY(66px)}}
+@keyframes pour{from{transform:scaleY(.12)}80%,to{transform:none}}
+@keyframes swap{from{transform:translateY(16px)}}
+@keyframes up{from{transform:translateY(48px);opacity:.2}}
+@media(max-width:800px){.panel{grid-template-columns:1fr}.panel .art{max-height:300px}}

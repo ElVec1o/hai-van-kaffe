@@ -15,11 +15,11 @@ export const FIELDS = {
   pay:       { group: "Every month", label: "Your own pay, total cost", min: 0, max: 80000, step: 1000, unit: "kr" }
 };
 
-const normal = { bags: 3000, cafeKg: 900, bagPrice: 139, cafePrice: 320, vat: 6, coffee: 124, freight: 60, lost: 3, batchKg: 200, batchCost: 4500, packing: 12, fixed: 9000, pay: 0 };
+const normal = { bags: 3000, cafeKg: 900, bagPrice: 169, cafePrice: 320, vat: 6, coffee: 124, freight: 60, lost: 3, batchKg: 200, batchCost: 4500, packing: 12, fixed: 9000, pay: 0 };
 export const SCENARIOS = {
-  bad:    { ...normal, bags: 1200, cafeKg: 240, bagPrice: 129, cafePrice: 290, coffee: 150, freight: 90, lost: 10, batchKg: 100 },
+  bad:    { ...normal, bags: 1200, cafeKg: 240, bagPrice: 139, cafePrice: 290, coffee: 150, freight: 90, lost: 10, batchKg: 100 },
   normal,
-  best:   { ...normal, bags: 6000, cafeKg: 2400, bagPrice: 169, cafePrice: 340, coffee: 110, freight: 45, lost: 1, batchKg: 400 }
+  best:   { ...normal, bags: 6000, cafeKg: 2400, bagPrice: 189, cafePrice: 340, coffee: 110, freight: 45, lost: 1, batchKg: 400 }
 };
 
 const GROSS = 1.2;                          // kg shipped per kg of coffee, with packaging

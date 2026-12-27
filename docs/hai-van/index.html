@@ -7,6 +7,7 @@
 <meta name="description" content="Vietnamesiskt kaffe rostat i Da Nang, för svenska kök och kaféer. Vietnamese coffee roasted in Da Nang, for Sweden.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3a40'/%3E%3Cpath d='M3 24 12 11l5 7 4-5 8 11z' fill='%23ffd84d'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../shared/story.css">
 <link rel="stylesheet" href="style.css">
 <script src="../shared/lang.js"></script>
 </head>
@@ -15,7 +16,7 @@
   <a class="logo" href="#main">Hải Vân Kaffe</a>
   <nav>
     <a href="#kaffe"><span lang="sv">Kaffet</span><span lang="en">Coffee</span></a>
-    <a href="#phin"><span lang="sv">Brygg</span><span lang="en">Brew</span></a>
+    <a href="#story"><span lang="sv">Höglandet</span><span lang="en">The highlands</span></a>
     <a href="#bestall"><span lang="sv">Beställ</span><span lang="en">Order</span></a>
     <button id="lang" type="button"><span lang="sv">English</span><span lang="en">Svenska</span></button>
   </nav>
@@ -23,19 +24,25 @@
 
 <main id="main">
 <section class="hero">
-  <svg class="pass" viewBox="0 0 1440 620" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <defs><linearGradient id="mist" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3df" stop-opacity="0"/><stop offset=".6" stop-color="#cfe3df" stop-opacity=".8"/><stop offset="1" stop-color="#cfe3df" stop-opacity="0"/></linearGradient></defs>
-    <circle cx="1090" cy="190" r="74" fill="#ffd84d"/>
-    <path fill="#9cc4c0" d="M0 370 130 310 250 345 420 235 560 320 700 262 850 350 1010 275 1170 340 1300 290 1440 335V620H0z"/>
-    <path fill="url(#mist)" d="M0 290H1440V440H0z"/>
-    <path fill="#4d8f8e" d="M0 450 170 375 300 430 480 330 640 425 800 380 960 455 1130 390 1290 450 1440 415V620H0z"/>
-    <path fill="url(#mist)" opacity=".75" d="M0 400H1440V520H0z"/>
-    <path fill="#0b3a40" d="M0 520C160 470 260 440 380 452S600 540 760 536s210-52 340-50 220 40 340 28V620H0z"/>
-    <path class="road" fill="none" stroke="#ffd84d" stroke-width="4" stroke-linecap="round" d="M-10 575C150 560 170 505 300 500s150 62 300 74 230-46 400-46 260 40 450 22"/>
+  <svg class="pass" viewBox="0 0 1440 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs><radialGradient id="mist"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+    <circle class="sun" cx="1060" cy="190" r="74" fill="#ffd84d"/>
+    <g class="birds" fill="none" stroke="#0b3a40" stroke-width="3.5" stroke-linecap="round"><path d="M0 0q9-10 18 0q9-10 18 0"/><path d="M52 24q8-9 16 0q8-9 16 0"/><path d="M-26 34q7-8 14 0q7-8 14 0"/></g>
+    <g class="lay l1"><path fill="#b4d3cf" d="M-60 400 90 300 200 350 330 230 470 330 600 250 740 345 900 215 1050 330 1200 265 1330 330 1500 270V760H-60z"/></g>
+    <g class="fog f1"><ellipse cx="420" cy="392" rx="520" ry="52" fill="url(#mist)"/><ellipse cx="1180" cy="372" rx="430" ry="44" fill="url(#mist)"/></g>
+    <g class="lay l2"><path fill="#7fb3ae" d="M-60 450C60 380 130 350 220 400S390 330 500 360 660 440 780 400 960 330 1080 380 1290 440 1500 360V760H-60z"/></g>
+    <g class="fog f2"><ellipse cx="820" cy="452" rx="600" ry="46" fill="url(#mist)"/></g>
+    <g class="lay l3"><path fill="#3f8281" d="M-60 520C120 420 260 410 420 470S720 520 880 470 1200 430 1500 500V760H-60z"/>
+      <g fill="none" stroke="#2b6a62" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 19"><path d="M30 508C160 440 270 438 400 484"/><path d="M10 530C150 462 280 458 430 506"/><path d="M900 492C1050 458 1200 456 1420 500"/><path d="M880 514C1050 478 1220 476 1440 522"/></g>
+      <g transform="translate(620 482)"><path fill="#0b3a40" d="M-40 4 0-32 40 4z"/><path fill="#ffd84d" d="M-26 4H26V28H-26z"/><path fill="#0b3a40" d="M-6 9H7V28H-6zM-23 28h5v22h-5zM18 28h5v22h-5z"/></g></g>
+    <path fill="#0b3a40" d="M-20 560C150 520 230 480 380 490S600 580 760 576 970 518 1100 522 1320 566 1460 546V700H-20z"/>
+    <path class="road" fill="none" stroke="#ffd84d" stroke-width="4" stroke-linecap="round" d="M-20 602C150 590 170 535 300 528S450 590 600 604 830 556 1000 554 1260 596 1460 574"/>
+    <g class="bike"><g transform="translate(0 1)"><circle cx="-13" cy="-7" r="7" fill="none" stroke="#fff" stroke-width="3"/><circle cx="14" cy="-7" r="7" fill="none" stroke="#fff" stroke-width="3"/><path d="M-14-9-4-18H8L14-8M8-18l3-8h5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path fill="#ffd84d" d="M-25-37H-8V-18H-25z"/><path d="M-1-20 2-34 9-25" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="3" cy="-41" r="5.5" fill="#fff"/></g></g>
+    <g class="bush" fill="none" stroke="#1c5a50" stroke-width="30" stroke-linecap="round" stroke-dasharray="0 42"><path d="M-10 664C260 626 520 672 760 660S1200 630 1450 656"/><path stroke="#17493f" d="M-30 696C260 658 520 704 760 692S1200 664 1450 690"/></g>
   </svg>
   <div class="hero-copy">
     <h1><span lang="sv">Rostat i Da&nbsp;Nang.<br>Drucket i Sverige.</span><span lang="en">Roasted in Da&nbsp;Nang.<br>Poured in Sweden.</span></h1>
-    <p><span lang="sv">Vietnamesiskt kaffe i små partier, för köket hemma och för kaféer. Vi öppnar 2027.</span><span lang="en">Vietnamese coffee in small batches, for kitchens and cafés. We open in 2027.</span></p>
+    <p><span lang="sv">Odlat i höglandet runt staden, i små partier för köket hemma och för kaféer. Vi öppnar 2027.</span><span lang="en">Grown in the highlands around the city, in small batches for kitchens and cafés. We open in 2027.</span></p>
     <a class="btn" href="#bestall"><span lang="sv">Gör en förfrågan</span><span lang="en">Make a request</span></a>
   </div>
 </section>
@@ -43,20 +50,20 @@
 <section id="kaffe" class="wrap">
   <h2><span lang="sv">Två kaffen att börja med</span><span lang="en">Two coffees to start with</span></h2>
   <div class="coffees">
-    <article class="coffee phin">
+    <article class="reveal coffee phin">
       <div class="bag" aria-hidden="true"><b>Phin</b><i>Robusta</i><small>250 g</small></div>
       <div>
         <h3>Phin</h3>
         <p><span lang="sv">Mörkrostad robusta. Kraftig, låg syra och mer koffein än arabica. Gjord för phinfilter, is och kondenserad mjölk.</span><span lang="en">Dark-roasted robusta. Strong, low in acidity and higher in caffeine than arabica. Made for a phin filter, ice and condensed milk.</span></p>
-        <p class="price">139 kr <span lang="sv">för 250 g</span><span lang="en">for 250 g</span></p>
+        <p class="price">169 kr <span lang="sv">för 250 g</span><span lang="en">for 250 g</span></p>
       </div>
     </article>
-    <article class="coffee brygg">
+    <article class="reveal coffee brygg">
       <div class="bag" aria-hidden="true"><b>Brygg</b><i>Arabica</i><small>250 g</small></div>
       <div>
         <h3>Brygg</h3>
-        <p><span lang="sv">Mellanrostad arabica från Cầu Đất, i höglandet utanför Đà Lạt. För bryggaren du redan har.</span><span lang="en">Medium-roasted arabica from Cầu Đất, in the highlands outside Đà Lạt. For the filter machine you already own.</span></p>
-        <p class="price">139 kr <span lang="sv">för 250 g</span><span lang="en">for 250 g</span></p>
+        <p><span lang="sv">Mellanrostad arabica från höglandet kring Da Nang. För bryggaren du redan har.</span><span lang="en">Medium-roasted arabica from the highlands around Da Nang. For the filter machine you already own.</span></p>
+        <p class="price">169 kr <span lang="sv">för 250 g</span><span lang="en">for 250 g</span></p>
       </div>
     </article>
   </div>
@@ -73,16 +80,7 @@
   </div>
 </section>
 
-<section id="phin" class="wrap">
-  <h2><span lang="sv">Cà phê sữa đá på fem minuter</span><span lang="en">Cà phê sữa đá in five minutes</span></h2>
-  <ol class="steps">
-    <li><strong>2 <span lang="sv">msk kondenserad mjölk</span><span lang="en">tbsp condensed milk</span></strong><span lang="sv">Häll den sötade mjölken i ett värmetåligt glas.</span><span lang="en">Pour the sweetened milk into a heatproof glass.</span></li>
-    <li><strong>20 g <span lang="sv">kaffe</span><span lang="en">coffee</span></strong><span lang="sv">Medelgrov malning i filtret. Lägg i pressen utan att trycka hårt.</span><span lang="en">Medium-coarse grind in the filter. Rest the press on top without pushing hard.</span></li>
-    <li><strong>30 ml, 95 °C</strong><span lang="sv">Blöt kaffet och vänta 30 sekunder.</span><span lang="en">Wet the coffee and wait 30 seconds.</span></li>
-    <li><strong>+ 90 ml</strong><span lang="sv">Fyll på, lägg på locket och låt droppa i fyra till fem minuter.</span><span lang="en">Top up, put the lid on and let it drip for four to five minutes.</span></li>
-    <li><strong><span lang="sv">Rör om, is</span><span lang="en">Stir, then ice</span></strong><span lang="sv">Rör tills mjölken löst sig. Häll över ett glas fullt med is.</span><span lang="en">Stir until the milk dissolves. Pour over a full glass of ice.</span></li>
-  </ol>
-</section>
+<section id="story" class="story"><h2><span lang="sv">Från höglandet till din kopp</span><span lang="en">From the highlands to your cup</span></h2></section>
 
 <section id="bestall" class="order">
   <div class="wrap two">
@@ -97,6 +95,7 @@
 </main>
 
 <footer class="wrap"><span>Hải Vân Kaffe</span><span>Đà Nẵng → Sverige</span></footer>
+<script src="../shared/story.js"></script>
 <script src="../shared/order.js"></script>
 <script src="../shared/switch.js"></script>
 </body>

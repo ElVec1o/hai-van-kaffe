@@ -1,6 +1,6 @@
 // Address that receives requests. While empty, the form copies the text instead of opening an email.
 const CONTACT_EMAIL = "";
-const BAG_PRICE = 139;
+const BAG_PRICE = 169;
 
 const T = {
   sv: {

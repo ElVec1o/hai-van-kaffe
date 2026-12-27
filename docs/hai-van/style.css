@@ -1,4 +1,4 @@
-:root{--deep:#0b3a40;--sea:#4d8f8e;--mist:#cfe3df;--pale:#f3f8f7;--milk:#ffd84d;--ink:#10292c;--red:#c8372d;color-scheme:light}
+:root{--rule:#b9cfcb;--c1:#dcebe8;--c2:#a5cbc6;--c3:#4d8f8e;--c4:#0b3a40;--c5:#ffd84d;--c6:#2b6a4e;--deep:#0b3a40;--sea:#4d8f8e;--mist:#cfe3df;--pale:#f3f8f7;--milk:#ffd84d;--ink:#10292c;--red:#c8372d;color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:3.85rem}
 body{margin:0;background:var(--pale);color:var(--ink);font:400 1.0625rem/1.6 BVP,system-ui,sans-serif}
@@ -23,14 +23,12 @@ nav button{font:inherit;color:inherit;background:none;border:1.5px solid var(--d
 nav button:hover{background:var(--deep);color:#fff}
 
 .hero{position:relative;background:var(--mist);min-height:min(88vh,820px);overflow:hidden}
-.pass{position:absolute;inset:auto 0 0;width:100%;height:72%}
+.pass{position:absolute;inset:auto 0 0;width:100%;height:80%}
 .hero-copy{position:relative;width:min(1120px,100% - 2.5rem);margin:auto;padding-top:clamp(2rem,6vh,4.5rem)}
 .hero h1{max-width:16ch}
 .hero p{font-size:1.2rem;max-width:27rem}
 .btn{display:inline-block;font:600 1.0625rem/1.2 BVP,sans-serif;background:var(--deep);color:#fff;border:0;border-radius:8px;padding:.95rem 1.4rem;text-decoration:none;cursor:pointer;margin-top:.5rem}
 .btn:hover{background:#15545c}
-.road{stroke-dasharray:1700;animation:drive 2.4s ease-out both}
-@keyframes drive{from{stroke-dashoffset:1700}}
 
 .coffees{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3rem}
 .coffee{display:grid;grid-template-columns:150px 1fr;gap:1.6rem;align-items:center}
@@ -46,11 +44,6 @@ nav button:hover{background:var(--deep);color:#fff}
 .origin{background:var(--deep);color:#eaf4f2;padding-block:clamp(3.5rem,8vw,6rem)}
 .origin p:first-child{margin-top:0}
 .origin h2{color:var(--milk)}
-
-.steps{list-style:none;padding:0;margin:3rem 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:1.5rem;counter-reset:s}
-.steps li{counter-increment:s;border-top:4px solid var(--sea);padding-top:.9rem;font-size:1rem}
-.steps li::before{content:counter(s);font:700 1.1rem Bricolage,sans-serif;color:#2f6d6c}
-.steps strong{display:block;font-weight:600;font-size:1.1rem;line-height:1.3;margin:.2rem 0 .5rem}
 
 .order{background:var(--milk);padding-block:clamp(3.5rem,8vw,6rem)}
 form{background:#fff;border-radius:12px;padding:clamp(1.25rem,3vw,2rem)}
@@ -69,7 +62,6 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding-block:2rem}
 
 @media(max-width:860px){
   .two,.coffees{grid-template-columns:1fr}
-  .steps{grid-template-columns:1fr}
 }
 @media(max-width:560px){
   nav{gap:.9rem}
@@ -80,4 +72,34 @@ footer{display:flex;justify-content:space-between;gap:1rem;padding-block:2rem}
   .hero{min-height:680px}
   .pass{height:52%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.road{animation:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* hero scene */
+.bike{offset-path:path("M-20 602C150 590 170 535 300 528S450 590 600 604 830 556 1000 554 1260 596 1460 574");offset-distance:46%}
+.birds{transform:translate(1220px,140px)}
+.pass{overflow:visible}
+@media(prefers-reduced-motion:no-preference){
+  .sun{animation:sunup 14s ease-in-out infinite alternate}
+  .f1{animation:drift2 26s ease-in-out infinite alternate}
+  .f2{animation:drift2 34s ease-in-out infinite alternate-reverse}
+  .birds{animation:birds 30s linear infinite}
+  .birds path{animation:flap .8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:50% 100%}
+  .bike{animation:ride 20s linear infinite}
+  .coffee .bag{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+  .coffee:hover .bag{transform:rotate(-4deg) translateY(-10px)}
+  @supports(animation-timeline:scroll()){
+    .lay{animation:sink linear both;animation-timeline:scroll();animation-range:0 90vh}
+    .l1{--d:130px}.l2{--d:85px}.l3{--d:42px}
+  }
+}
+@keyframes sunup{from{transform:translateY(80px)}to{transform:translateY(-20px)}}
+@keyframes drift2{from{transform:translateX(-170px)}to{transform:translateX(170px)}}
+@keyframes birds{from{transform:translate(1520px,330px)}80%{opacity:1}to{transform:translate(900px,-60px);opacity:0}}
+@keyframes flap{to{transform:scaleY(.35)}}
+@keyframes ride{from{offset-distance:0%}to{offset-distance:100%}}
+@keyframes sink{to{transform:translateY(var(--d))}}
+/* story */
+.story{width:min(1120px,100% - 2.5rem);margin:auto;padding-block:clamp(4rem,9vw,7rem)}
+.tabs{gap:1.8rem;margin:2.2rem 0 2.4rem;border-bottom:2px solid var(--rule)}
+.tabs button{padding:.8rem 0;font-weight:600;border-bottom:4px solid transparent;margin-bottom:-2px}
+.tabs button:hover{border-color:var(--sea)}.tabs [aria-selected=true]{border-color:var(--deep)}

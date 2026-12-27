@@ -5,12 +5,12 @@ Written 27 December 2026. Amounts in SEK, at 2,475 VND per SEK.
 
 ## The plan in short
 
-Import small batches of coffee roasted in Da Nang, fly them to Sweden, and sell them as 250 g bags online and 1 kg bags to cafés and restaurants.
+Import small batches of coffee grown in the highlands around Da Nang and roasted in the city, fly them to Sweden, and sell them as 250 g bags online and 1 kg bags to cafés and restaurants.
 
 - **Why it can work:** Swedes drink a lot of coffee (CBI puts it at 9.9 kg per person a year), roasted coffee from Vietnam enters the EU at 0% duty instead of 7.5%, and few Swedish shops sell good Vietnamese coffee.
 - **What decides it:** air freight cost, and whether the roastery can trace every lot to the farm plot.
-- **Money:** about 52 SEK left per 250 g bag at a price of 139. Break-even is about 2,100 bags a year with no café sales and no salary.
-- **Price:** 139 is probably too low. The closest competitor charges 179–209. Test 169.
+- **Money:** about 80 SEK left per 250 g bag at a price of 169. Break-even is about 1,400 bags a year with no café sales and no salary.
+- **Price:** 169, a little under the closest competitor at 179–209.
 - **Start small:** roughly 95,000 SEK gets one 200 kg batch to market.
 
 ## Settle this first: the deforestation rule (EUDR)
@@ -31,9 +31,11 @@ The importer files a due diligence statement in the EU system before customs cle
 
 | Product | Coffee | For | Planned price |
 |---|---|---|---|
-| Phin | Robusta, dark roast | Phin filter, iced coffee with condensed milk | 139 per 250 g |
-| Brygg | Arabica from Cầu Đất, medium roast | Swedish filter brewers | 139 per 250 g |
+| Phin | Robusta, dark roast | Phin filter, iced coffee with condensed milk | 169 per 250 g |
+| Brygg | Arabica, medium roast | Swedish filter brewers | 169 per 250 g |
 | Café bag | Either | Cafés and restaurants | 320 per kg excl. VAT |
+
+Both coffees are from the highlands around Da Nang. Get the village, altitude and farm plots from the roastery: the deforestation rule needs the plots, and the website promises the village and altitude for each batch.
 
 Add phin filters later: they sell well as a kit and have no roast date.
 
@@ -63,16 +65,17 @@ TRAN is the direct competitor. Buy its coffee and taste it against yours. The di
 | Duty, with proof of origin | 0 |
 | Unsold or damaged, 3% | 1.8 |
 | **Landed cost** | **61.4** |
-| Price excl. 6% VAT | 131.1 |
-| Card fees, picking and packing | 17.5 |
-| **Left per bag** | **52.2** |
+| Price excl. 6% VAT | 159.4 |
+| Card fees, picking and packing | 18.2 |
+| **Left per bag** | **79.7** |
 
 The customer pays delivery. A café kilo leaves about 74.
 
 ### Where these prices come from
 
-- **139 per bag and 320 per café kilo are my proposals,** not quotes. 139 was set a little above Johan & Nyström's blend, then checked against cost. Later price checks (table above) suggest it is too low. No Swedish café price list was found to check 320 against.
-- **Coffee, 124 per kg,** is the average of roasted robusta (234,000 VND) and Cầu Đất arabica (378,000 VND) from one undated price list that came up in a web search. The supplier could not be identified and the document could not be opened to check. **It is not your roastery's price.**
+- **169 per bag** was set after comparing Swedish shops: above blends at 118–130, under TRAN at 179–209.
+- **320 per café kilo is my proposal.** No Swedish café price list was found to check it against.
+- **Coffee, 124 per kg,** is the average of roasted robusta (234,000 VND) and arabica from Cầu Đất, further south (378,000 VND), from one undated price list that came up in a web search. The supplier could not be identified and the document could not be opened to check. **It is not your roastery's price, and not for coffee from around Da Nang.**
 - **Freight, packing, customs, lab and fixed costs are estimates.**
 
 Change any of them in the [calculator](docs/calculator/); its numbers live in [`model.js`](docs/calculator/model.js).
@@ -81,10 +84,10 @@ Change any of them in the [calculator](docs/calculator/); its numbers live in [`
 
 | Air freight per kg | Left per bag | Left per café kilo |
 |---|---|---|
-| 40 | 58 | 99 |
-| **60 (assumed)** | **52** | **74** |
-| 90 | 43 | 37 |
-| 120 | 34 | 0 |
+| 40 | 86 | 99 |
+| **60 (assumed)** | **80** | **74** |
+| 90 | 71 | 37 |
+| 120 | 61 | 0 |
 
 Above roughly 90 per kg, café sales stop being worth it. Sea freight is cheaper but takes weeks from the roast's freshness, so keep it for phin filters and packaging.
 
@@ -94,16 +97,16 @@ Above roughly 90 per kg, café sales stop being worth it. Sea freight is cheaper
 |---|---|---|---|
 | 250 g bags | 1,200 | 3,000 | 6,000 |
 | Café kilos | 240 | 900 | 2,400 |
-| Bag price | 129 | 139 | 169 |
+| Bag price | 139 | 169 | 189 |
 | Café price per kg | 290 | 320 | 340 |
 | Coffee cost per kg | 150 | 124 | 110 |
 | Air freight per kg | 90 | 60 | 45 |
 | Unsold or damaged | 10% | 3% | 1% |
 | Shipment size | 100 kg | 200 kg | 400 kg |
-| Revenue excl. VAT | 216,000 | 681,000 | 1,773,000 |
-| **Result before salary and tax** | **−107,000** | **116,000** | **786,000** |
+| Revenue excl. VAT | 227,000 | 766,000 | 1,886,000 |
+| **Result before salary and tax** | **−96,000** | **198,000** | **897,000** |
 
-In the bad case every café kilo loses money. In the normal case, a bag price of 169 instead of 139 would lift the result to about 198,000, if sales stayed the same.
+In the bad case every café kilo loses money. In the normal case, dropping the bag price to 139 would cut the result to about 116,000 if sales stayed the same.
 
 Fixed costs are set at 9,000 a month. These are scenarios, not forecasts. Even the normal case is a side income, not a full salary.
 
@@ -136,7 +139,7 @@ Import VAT at 6% is also reported and normally recovered through the VAT return.
 - [ ] Swedish label: name, net weight, best before, importer's name and address, lot number, origin
 - [ ] No organic claims without EU organic certification
 
-Food VAT is 6% until 31 December 2027, then due to return to 12%. At a 139 price that costs about 7 per bag.
+Food VAT is 6% until 31 December 2027, then due to return to 12%. At a 169 price that costs about 9 per bag.
 
 ## First 90 days
 

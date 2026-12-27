@@ -31,6 +31,19 @@
     ask: svg(`<rect width="480" height="400" class="c1"/><g class="sway"><path class="c4" d="M140 60H340L352 366H128z"/><path class="c5" d="M138 104H342L345 176H135z"/><path class="c3" d="M129 340 190 268 226 304 276 238 351 340V366H128z"/></g><g class="beans">${bean(70, 350, 1.5, 20)}${bean(414, 344, 1.5, -30)}${bean(92, 376, 1.5, -10)}${bean(384, 374, 1.5, 40)}</g>`, "ask")
   };
 
+  // Designs with <body data-photos> show photos in place of these drawings.
+  const PHOTOS = {
+    land: ["bana", "Stenhanden vid Bà Nà, i bergen väster om Da Nang", "The stone hand at Bà Nà, in the mountains west of Da Nang"],
+    pick: ["cherries", "Kaffebär. Genrebild", "Coffee cherries. Stock photo"],
+    roast: ["roaster", "Bönor på väg att svalna. Genrebild", "Beans cooling after the roast. Stock photo"],
+    brew: ["coffee", "Kokoskaffe och saltkaffe i Hanoi", "Coconut coffee and salt coffee in Hanoi"],
+    ask: ["beans", "Mörkrostade bönor. Genrebild", "Dark roasted beans. Stock photo"]
+  };
+  const picture = id => {
+    const p = "photos" in document.body.dataset && PHOTOS[id];
+    return p ? `<figure class="photo"><img src="../photos/${p[0]}.webp" alt="" loading="lazy"><figcaption>${both(p[1], p[2])}</figcaption></figure>` : ART[id];
+  };
+
   const recipe = (name, how) => `<div class="recipe"><h4>${name}</h4><p>${both(...how)}</p></div>`;
   const faq = (q, a) => `<details><summary>${both(...q)}</summary><p>${both(...a)}</p></details>`;
   const TABS = [
@@ -45,9 +58,10 @@
     ["roast", ["Rostningen", "The roast"], ["En kvart avgör smaken", "Fifteen minutes decide the taste"], `
       <p>${both("I Da Nang hälls de gröna bönorna i en het trumma. De gulnar, doftar bröd och blir bruna. Sedan hörs ett knaster, ungefär som popcorn. Det kallas första knäcken.", "In Da Nang the green beans go into a hot drum. They turn yellow, smell of bread, and brown. Then comes a crackle, a bit like popcorn. Roasters call it first crack.")}</p>
       <p>${both("Brygg tas ut en stund efter knäcken, medan syran finns kvar. Phin får gå längre, tills smaken drar åt mörk choklad och klarar både is och söt mjölk.", "Brygg comes out a little after the crack, while some acidity is left. Phin stays in longer, until it tastes closer to dark chocolate and can stand up to ice and sweet milk.")}</p>
-      ${facts([[["Brygg", "Brygg"], ["Mellanrost", "Medium"]], [["Phin", "Phin"], ["Mörkrost", "Dark"]], [["På påsen", "On the bag"], ["Rostdatum", "Roast date"]]])}`],
+      ${facts([[["Brygg", "Brygg"], ["Mellanrost", "Medium"]], [["Phin", "Phin"], ["Mörkrost", "Dark"]], [["Förslutning", "Sealed"], ["Direkt, i påse med ventil", "Straight away, in a valve bag"]], [["På påsen", "On the bag"], ["Rostdatum", "Roast date"]]])}`],
     ["trip", ["Resan hit", "The trip here"], ["Med flyg, i små partier", "By air, in small batches"], `
-      <p>${both("Färdigrostat kaffe tappar arom för varje vecka. Därför flyger vi hem små partier i stället för att fylla en container som är på väg i över en månad.", "Roasted coffee loses aroma every week. So we fly small batches home instead of filling a container that spends more than a month on the way.")}</p>
+      <p>${both("Färdigrostat kaffe tappar arom för varje vecka. Därför flyger vi hem små partier i stället för att skicka dem med båt i ungefär sju veckor.", "Roasted coffee loses aroma every week. So we fly small batches home instead of sending them by sea for about seven weeks.")}</p>
+      <p>${both("Påsens envägsventil släpper ut koldioxiden från rostningen. Kaffet kan därför förslutas och skickas direkt, utan att först vila i Da Nang.", "The bag's one-way valve lets out the carbon dioxide from roasting. So the coffee can be sealed and shipped straight away, without resting in Da Nang first.")}</p>
       <p>${both("Varje parti ska testas på labb och kunna spåras till marken där det odlades innan vi säljer det.", "Every batch is to be lab-tested, and traceable to the land it was grown on, before we sell it.")}</p>
       ${facts([[["Odlas", "Grown"], ["Höglandet kring Da Nang", "Highlands around Da Nang"]], [["Rostas", "Roasted"], ["Da Nang", "Da Nang"]], [["Säljs", "Sold"], ["Sverige, från 2027", "Sweden, from 2027"]]])}`],
     ["brew", ["Bryggningen", "Brewing"], ["Tre sätt att dricka det", "Three ways to drink it"], `
@@ -57,6 +71,7 @@
     ["ask", ["Bra att veta", "Good to know"], ["Frågor vi brukar tänka på", "Questions you might have"], `
       ${faq(["Måste jag ha ett phinfilter?", "Do I need a phin filter?"], ["Nej. Phin fungerar också bra i mokabryggare eller presskanna. Brygg är gjort för en vanlig kaffebryggare.", "No. Phin also works well in a moka pot or French press. Brygg is made for an ordinary filter machine."])}
       ${faq(["Hur starkt är robusta?", "How strong is robusta?"], ["Robusta har ungefär dubbelt så mycket koffein som arabica. Börja med en liten kopp.", "Robusta has about twice the caffeine of arabica. Start with a small cup."])}
+      ${faq(["Vad är den lilla knappen på påsen?", "What is the small button on the bag?"], ["En envägsventil. Den släpper ut gasen som nyrostat kaffe avger och hindrar luft från att komma in. Kläm inte på påsen för att lukta: då trycker du bara ut aromen.", "A one-way valve. It lets out the gas that fresh coffee gives off and stops air coming in. Don't squeeze the bag to smell it: that only pushes the aroma out."])}
       ${faq(["Hur förvarar jag kaffet?", "How do I store it?"], ["Tätt, mörkt och i rumstemperatur. Mal precis före bryggning om du kan.", "Airtight, dark and at room temperature. Grind just before brewing if you can."])}
       ${faq(["När kan jag köpa?", "When can I buy it?"], ["Under 2027. Skicka en förfrågan redan nu, den är inte bindande.", "During 2027. Send a request now if you like; it isn't binding."])}
       ${faq(["Säljer ni till kaféer?", "Do you sell to cafés?"], ["Ja, i kilopåsar och med eget pris. Välj kafé i förfrågan nedan.", "Yes, in 1 kg bags with their own price. Choose café in the request below."])}`]
@@ -67,7 +82,7 @@
   const box = document.createElement("div");
   box.className = "storybox";
   box.innerHTML = `<div class="tabs" role="tablist">${TABS.map(([id, t]) => `<button type="button" role="tab" id="t-${id}" aria-controls="p-${id}">${both(...t)}</button>`).join("")}</div>` +
-    TABS.map(([id, , h, body]) => `<div class="panel" role="tabpanel" id="p-${id}" aria-labelledby="t-${id}" tabindex="0">${ART[id]}<div class="words"><h3>${both(...h)}</h3>${body}</div></div>`).join("");
+    TABS.map(([id, , h, body]) => `<div class="panel" role="tabpanel" id="p-${id}" aria-labelledby="t-${id}" tabindex="0">${picture(id)}<div class="words"><h3>${both(...h)}</h3>${body}</div></div>`).join("");
   root.append(box);
 
   const tabs = [...box.querySelectorAll("[role=tab]")];

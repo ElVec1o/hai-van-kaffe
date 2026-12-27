@@ -6,7 +6,7 @@ export const FIELDS = {
   cafePrice: { group: "Prices", label: "Café price per kg, excl. VAT", min: 150, max: 600, step: 5, unit: "kr" },
   vat:       { group: "Prices", label: "Food VAT", min: 0, max: 25, step: 1, unit: "%" },
   coffee:    { group: "Costs per kg", label: "Roasted coffee from the roastery", min: 50, max: 400, step: 1, unit: "kr" },
-  freight:   { group: "Costs per kg", label: "Air freight, per kg shipped", min: 10, max: 200, step: 1, unit: "kr" },
+  freight:   { group: "Costs per kg", label: "Air freight door to door, per kg shipped", min: 10, max: 200, step: 1, unit: "kr" },
   lost:      { group: "Costs per kg", label: "Coffee unsold or damaged", min: 0, max: 30, step: 1, unit: "%" },
   batchKg:   { group: "Each shipment", label: "Shipment size", min: 20, max: 1000, step: 10, unit: "kg" },
   batchCost: { group: "Each shipment", label: "Customs agent and lab test", min: 0, max: 15000, step: 100, unit: "kr" },
@@ -15,11 +15,11 @@ export const FIELDS = {
   pay:       { group: "Every month", label: "Your own pay, total cost", min: 0, max: 80000, step: 1000, unit: "kr" }
 };
 
-const normal = { bags: 3000, cafeKg: 900, bagPrice: 169, cafePrice: 320, vat: 6, coffee: 124, freight: 60, lost: 3, batchKg: 200, batchCost: 4500, packing: 12, fixed: 9000, pay: 0 };
+const normal = { bags: 3000, cafeKg: 900, bagPrice: 169, cafePrice: 320, vat: 6, coffee: 124, freight: 80, lost: 3, batchKg: 200, batchCost: 4500, packing: 12, fixed: 9000, pay: 0 };
 export const SCENARIOS = {
-  bad:    { ...normal, bags: 1200, cafeKg: 240, bagPrice: 139, cafePrice: 290, coffee: 150, freight: 90, lost: 10, batchKg: 100 },
+  bad:    { ...normal, bags: 1200, cafeKg: 240, bagPrice: 139, cafePrice: 290, coffee: 150, freight: 105, lost: 10, batchKg: 100 },
   normal,
-  best:   { ...normal, bags: 6000, cafeKg: 2400, bagPrice: 189, cafePrice: 340, coffee: 110, freight: 45, lost: 1, batchKg: 400 }
+  best:   { ...normal, bags: 6000, cafeKg: 2400, bagPrice: 189, cafePrice: 340, coffee: 110, freight: 55, lost: 1, batchKg: 400 }
 };
 
 const GROSS = 1.2;                          // kg shipped per kg of coffee, with packaging

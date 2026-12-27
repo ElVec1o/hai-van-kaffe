@@ -15,18 +15,18 @@ p{margin:.5rem 0;max-width:38rem}
 .view iframe{position:absolute;inset:0 auto auto 0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.45));pointer-events:none}
 .card h2{font-size:1.7rem;margin-top:.9rem}.card:hover h2{text-decoration:underline;text-underline-offset:.2em}
 :focus-visible{outline:3px solid #e39a00;outline-offset:4px;border-radius:12px}
-.calc{display:inline-block;background:#0b3a40;color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:.9rem 1.3rem}.calc:hover{background:#15545c}
+.calc{display:inline-block;background:#0b3a40;color:#fff;text-decoration:none;font-weight:600;border-radius:8px;padding:.9rem 1.3rem}.calc:hover{background:#15545c}.more{display:flex;flex-wrap:wrap;gap:.8rem}
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
 </style></head><body><main>
 <h1>Four names, four designs</h1>
 <p>Same two coffees and prices in each, so you're only comparing the look and the name. Every site has a bar at the bottom for jumping between them.</p>
 <div class="grid">
-<a class="card" href="hai-van/"><span class="view"><iframe src="hai-van/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Hải Vân Kaffe</h2><p>“Sea and clouds”, the mountain pass by Da Nang. Calm and scenic.</p></a>
+<a class="card" href="hai-van/"><span class="view"><iframe src="hai-van/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Hải Vân Kaffe</h2><p>“Sea and clouds”, the mountain pass by Da Nang. Calm, with misty mountain photos.</p></a>
 <a class="card" href="fika-da/"><span class="view"><iframe src="fika-da/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Fika Đá</h2><p>Swedish fika plus the Vietnamese word for ice. Loud street-sign look, with a glass you can mix.</p></a>
 <a class="card" href="rang/"><span class="view"><iframe src="rang/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Rang</h2><p>“To roast” in Vietnamese. Bold and technical, built around a roast curve.</p></a>
-<a class="card" href="song-han/"><span class="view"><iframe src="song-han/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Sông Hàn</h2><p>The river through Da Nang, at night with the Dragon Bridge lit. Warm and atmospheric.</p></a>
+<a class="card" href="song-han/"><span class="view"><iframe src="song-han/" title="" tabindex="-1" aria-hidden="true" loading="lazy"></iframe></span><h2>Sông Hàn</h2><p>The river through Da Nang, photographed at night. Dark and atmospheric.</p></a>
 </div>
-<a class="calc" href="calculator/">Open the profit calculator</a>
+<p class="more"><a class="calc" href="plan/">Read the business plan</a> <a class="calc" href="calculator/">Open the profit calculator</a></p>
 </main>
 <script>const fit=()=>document.querySelectorAll(".view").forEach(v=>v.style.setProperty("--s",v.clientWidth/1280));fit();addEventListener("resize",fit)</script>
 </body></html>
